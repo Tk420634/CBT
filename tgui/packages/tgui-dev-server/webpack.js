@@ -56,16 +56,21 @@ class WebpackCompiler {
       }
       logger.log('compiling');
     });
-    // Start reloading when it's finished
-    compiler.hooks.done.tap('tgui-dev-server', async stats => {
-      // Load source maps
-      await loadSourceMaps(this.bundleDir);
-      // Reload cache
-      await reloadByondCache(this.bundleDir);
-      // Notify all clients that update has happened
-      link.broadcastMessage({
-        type: 'hotUpdate',
-      });
+    let publishedBuild = false;
+    // Finish publishing this build before the watcher can start another.
+    compiler.hooks.done.tapPromise('tgui-dev-server', async stats => {
+      if (stats.hasErrors()) {
+        return;
+      }
+      try {
+        await loadSourceMaps(this.bundleDir);
+        await reloadByondCache(this.bundleDir, publishedBuild);
+        link.publishHotUpdate(stats.hash);
+        publishedBuild = true;
+      }
+      catch (err) {
+        logger.error('failed to publish build', err);
+      }
     });
     // Start watching
     logger.log('watching for changes');

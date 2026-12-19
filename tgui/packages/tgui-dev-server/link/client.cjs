@@ -5,15 +5,19 @@
  */
 
 let socket;
+let reconnectTimer;
+let reconnectOnClose = false;
+let disconnected = false;
+let unloading = false;
 const queue = [];
 const subscribers = [];
 
 const ensureConnection = () => {
   if (process.env.NODE_ENV !== 'production') {
-    if (!window.WebSocket) {
+    if (unloading || !window.WebSocket) {
       return;
     }
-    if (!socket || socket.readyState === WebSocket.CLOSED) {
+    if (!socket && !reconnectTimer) {
       const DEV_SERVER_IP = process.env.DEV_SERVER_IP || '127.0.0.1';
       socket = new WebSocket(`ws://${DEV_SERVER_IP}:3000`);
       socket.onopen = () => {
@@ -21,6 +25,16 @@ const ensureConnection = () => {
         while (queue.length !== 0) {
           const msg = queue.shift();
           socket.send(msg);
+        }
+      };
+      socket.onclose = () => {
+        socket = undefined;
+        disconnected = true;
+        if (reconnectOnClose && !unloading) {
+          reconnectTimer = setTimeout(() => {
+            reconnectTimer = undefined;
+            ensureConnection();
+          }, 1000);
         }
       };
       socket.onmessage = event => {
@@ -34,7 +48,13 @@ const ensureConnection = () => {
 };
 
 if (process.env.NODE_ENV !== 'production') {
-  window.onunload = () => socket && socket.close();
+  window.onunload = () => {
+    unloading = true;
+    clearTimeout(reconnectTimer);
+    if (socket) {
+      socket.close();
+    }
+  };
 }
 
 export const subscribe = fn => subscribers.push(fn);
@@ -97,7 +117,7 @@ export const sendMessage = msg => {
     // Send message using WebSocket
     if (window.WebSocket) {
       ensureConnection();
-      if (socket.readyState === WebSocket.OPEN) {
+      if (socket && socket.readyState === WebSocket.OPEN) {
         socket.send(json);
       }
       else {
@@ -140,31 +160,48 @@ export const setupHotReloading = () => {
       && process.env.WEBPACK_HMR_ENABLED
       && window.WebSocket) {
     if (module.hot) {
-      ensureConnection();
-      sendLogEntry(0, null, 'setting up hot reloading');
-      subscribe(msg => {
-        const { type } = msg;
-        sendLogEntry(0, null, 'received', type);
-        if (type === 'hotUpdate') {
-          const status = module.hot.status();
-          if (status !== 'idle') {
-            sendLogEntry(0, null, 'hot reload status:', status);
+      let pendingUpdate;
+      let updating = false;
+
+      const applyUpdates = async () => {
+        updating = true;
+        while (pendingUpdate) {
+          const { hash, canReload } = pendingUpdate;
+          pendingUpdate = undefined;
+          try {
+            while (__webpack_hash__ !== hash) {
+              const previousHash = __webpack_hash__;
+              const modules = await module.hot.check(true);
+              sendLogEntry(0, null, 'outdated modules', modules);
+              if (!modules || __webpack_hash__ === previousHash) {
+                break;
+              }
+            }
+          }
+          catch (err) {
+            sendLogEntry(0, null, 'reload error', err);
+          }
+          if (__webpack_hash__ !== hash && canReload) {
+            window.location.reload();
             return;
           }
-          module.hot
-            .check({
-              ignoreUnaccepted: true,
-              ignoreDeclined: true,
-              ignoreErrored: true,
-            })
-            .then(modules => {
-              sendLogEntry(0, null, 'outdated modules', modules);
-            })
-            .catch(err => {
-              sendLogEntry(0, null, 'reload error', err);
-            });
+        }
+        updating = false;
+      };
+
+      subscribe(({ type, hash, snapshot }) => {
+        if (type === 'hotUpdate' && hash) {
+          // A newly loaded page may still be served stale assets. Only a
+          // live update or a reconnect can trigger a full page reload.
+          pendingUpdate = { hash, canReload: !snapshot || disconnected };
+          if (!updating) {
+            applyUpdates();
+          }
         }
       });
+      reconnectOnClose = true;
+      ensureConnection();
+      sendLogEntry(0, null, 'setting up hot reloading');
     }
   }
 };

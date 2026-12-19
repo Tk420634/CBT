@@ -72,7 +72,10 @@ const onCacheRootFound = cacheRoot => {
   fs.closeSync(fs.openSync(cacheRoot + '/dummy', 'w'));
 };
 
-export const reloadByondCache = async bundleDir => {
+export const reloadByondCache = async (
+  bundleDir,
+  preserveHotUpdates = false,
+) => {
   const cacheRoot = await findCacheRoot();
   if (!cacheRoot) {
     return;
@@ -90,19 +93,24 @@ export const reloadByondCache = async bundleDir => {
   const dssPromise = DreamSeeker.getInstancesByPids(pids);
   // Copy assets
   const assets = await resolveGlob(bundleDir, './*.+(bundle|chunk|hot-update).*');
+  const assetNames = new Set(assets.map(asset => basename(asset)));
   for (let cacheDir of cacheDirs) {
-    // Clear garbage
-    const garbage = await resolveGlob(cacheDir, './*.+(bundle|chunk|hot-update).*');
+    // Open windows may still be applying earlier updates from this session.
+    const cachedAssets = await resolveGlob(cacheDir, preserveHotUpdates
+      ? './*.+(bundle|chunk).*'
+      : './*.+(bundle|chunk|hot-update).*');
     try {
       // Plant a dummy, we're avoiding world topic by placing it here..?
       fs.closeSync(fs.openSync(cacheDir + '/dummy', 'w'));
-      for (let file of garbage) {
-        fs.unlinkSync(file);
-      }
       // Copy assets
       for (let asset of assets) {
         const destination = resolvePath(cacheDir, basename(asset));
         fs.writeFileSync(destination, fs.readFileSync(asset));
+      }
+      for (let file of cachedAssets) {
+        if (!assetNames.has(basename(file))) {
+          fs.unlinkSync(file);
+        }
       }
       logger.log(`copied ${assets.length} files to '${cacheDir}'`);
     }
@@ -119,6 +127,8 @@ export const reloadByondCache = async bundleDir => {
       dreamseeker.topic({
         tgui: 1,
         type: 'cacheReloaded',
+      }).catch(err => {
+        logger.error('failed to notify dreamseeker', err.message);
       });
     }
   }
