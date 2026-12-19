@@ -150,7 +150,7 @@ GLOBAL_VAR_INIT(last_attraction_time, 0)
 
 	var/allow_movement_on_non_turfs = FALSE
 	var/move_to_delay = 4
-	var/minimum_distance = 0
+	var/minimum_distance = 1
 	var/target_coords
 	var/RTS_move_target_range = 2
 
@@ -400,7 +400,6 @@ GLOBAL_VAR_INIT(last_attraction_time, 0)
 	RegisterSignal(src, COMSIG_MOB_IS_IMPORTANT,PROC_REF(am_i_important))
 	RegisterSignal(src, COMSIG_ATOM_QUEST_SCANNED,PROC_REF(i_got_scanned))
 	RegisterSignal(src, COMSIG_RTS_SELECTED,PROC_REF(i_got_selected))
-	RegisterSignal(src, COMSIG_MOVELOOP_PREPROCESS_CHECK,PROC_REF(GetAttractionMovementFlags))
 
 /mob/living/simple_animal/proc/i_got_scanned(datum/source, mob/scanner)
 	if(!nest_coords)
@@ -590,15 +589,9 @@ GLOBAL_VAR_INIT(last_attraction_time, 0)
 	set waitfor = FALSE
 	if(seconds_per_wander == -1) //stops wandering entirely
 		return FALSE
-	if(IsAttractionMoving())
-		if(ShouldStopAttractionMovement())
-			InterruptAttractionMovement()
-		else
-			return FALSE
 	if(!CanWander())
-		walk(src, 0) //stop mid walk
 		return FALSE
-	if(AutomateAttraction())
+	if(HandleAttraction())
 		return FALSE
 	if(world.time < last_wander_time + (seconds_per_wander SECONDS))
 		return FALSE
@@ -607,6 +600,31 @@ GLOBAL_VAR_INIT(last_attraction_time, 0)
 	if(Process_Spacemove(anydir))
 		Move(get_step(src, anydir), anydir)
 	return TRUE
+
+/mob/living/simple_animal/proc/HandleAttraction()
+	if(!current_attraction)
+		return FALSE
+	var/atom/my_target = current_attraction.GetTarget()
+	if(!my_target)
+		KillAttraction()
+		return FALSE
+	var/turf/T = get_turf(src)
+	if(get_dist(T, my_target) < 4)
+		KillAttraction()
+		return FALSE
+	Goto(current_attraction.GetTarget(), move_to_delay, minimum_distance)
+	return TRUE
+
+/mob/living/simple_animal/proc/KillAttraction()
+	if(current_attraction)
+		QDEL_NULL(current_attraction)
+		walk(src, 0)
+	return FALSE
+
+/mob/living/simple_animal/proc/Goto(targette, delay, minimum_distance)
+	if(CHECK_BITFIELD(mobility_flags, MOBILITY_MOVE))
+		set_glide_size(DELAY_TO_GLIDE_SIZE(move_to_delay))
+		walk_to(src, targette, minimum_distance, delay)
 
 /mob/living/simple_animal/proc/handle_automated_speech(override)
 	set waitfor = FALSE
@@ -664,68 +682,6 @@ GLOBAL_VAR_INIT(last_attraction_time, 0)
 		return FALSE
 	return TRUE
 
-/mob/living/simple_animal/proc/GetAttractionMovementFlags()
-	if(!istype(current_attraction))
-		return MOVELOOP_KILL_PATH_AND_GIVE_UP
-	if(!CanWander(TRUE))
-		return MOVELOOP_KILL_PATH_AND_GIVE_UP
-	var/turf/dest = current_attraction.GetTarget()
-	if(get_dist(get_turf(src), dest) <= wander_attractor_arrival_distance && prob(25))
-		return MOVELOOP_KILL_PATH_AND_GIVE_UP
-	return NONE
-
-/mob/living/simple_animal/proc/ShouldStopAttractionMovement()
-	return GetAttractionMovementFlags() == MOVELOOP_KILL_PATH_AND_GIVE_UP
-
-/mob/living/simple_animal/proc/AutomateAttraction()
-	if(!istype(current_attraction))
-		return FALSE
-	if(IsAttractionMoving())
-		if(ShouldStopAttractionMovement())
-			InterruptAttractionMovement()
-		else
-			return TRUE
-	var/turf/dest = current_attraction.GetTarget()
-	if(!dest)
-		InterruptAttractionMovement()
-		return FALSE
-	. = SSmove_manager.jps_move(
-		src,
-		dest,
-		attracted_move_to_delay,
-		null,
-		null,
-		30,
-		2,
-		get_idcard(TRUE),
-		FALSE,
-		null,
-		null,
-		SSmobattraction,
-		1,
-		NONE,
-		null
-	)
-	if(.)
-		last_wander_time = 0
-
-/mob/living/simple_animal/proc/IsAttractionMoving()
-	if(!istype(current_attraction))
-		return FALSE
-	if(!CheckAttractorMoved())
-		InterruptAttractionMovement()
-		return FALSE
-	var/datum/move_loop/MP = SSmove_manager.processing_on(src, SSmobattraction)
-	return istype(MP)
-
-/mob/living/simple_animal/proc/InterruptAttractionMovement()
-	if(!istype(current_attraction))
-		return
-	. = TRUE
-	var/datum/move_loop/MP = SSmove_manager.processing_on(src, SSmobattraction)
-	if(MP)
-		qdel(MP)
-	QDEL_NULL(current_attraction)
 
 /mob/living/simple_animal/proc/AttractionAct(atom/target_origin, intensity, max_range, duration)
 	if(!attractable)
@@ -744,22 +700,6 @@ GLOBAL_VAR_INIT(last_attraction_time, 0)
 	handle_automated_movement()
 	return TRUE
 
-/mob/living/simple_animal/proc/CheckAttractorMoved()
-	if(!istype(current_attraction))
-		return FALSE
-	if(!last_attraction_check_coords || !last_attraction_check_time)
-		last_attraction_check_coords = atom2coords(src)
-		last_attraction_check_time = world.time
-		return TRUE
-	if(world.time < last_attraction_check_time + (attraction_cooldown))
-		return TRUE
-	var/turf/here = get_turf(src)
-	var/turf/last_here = coords2turf(last_attraction_check_coords)
-	if(get_dist(here, last_here) < attraction_stuck_check_distance)
-		return FALSE
-	last_attraction_check_coords = atom2coords(src)
-	last_attraction_check_time = world.time
-	return TRUE
 
 /*
 /mob/living/simple_animal/proc/environment_is_safe(datum/gas_mixture/environment, check_temp = FALSE)
@@ -997,17 +937,6 @@ GLOBAL_VAR_INIT(last_attraction_time, 0)
 	if(head && !skip_worn)
 		dropItemToGround(head)
 	. = ..()
-
-/mob/living/simple_animal/update_overlays()
-	. = ..()
-	if(SSnpcpool.debug_attraction)
-		if(IsAttractionMoving())
-			if(current_attraction)
-				maptext = "Attracted to [current_attraction.target_x], [current_attraction.target_y], [current_attraction.target_z]"
-			else
-				maptext = null
-		else
-			maptext = null
 
 /mob/living/simple_animal/proc/CanAttack(atom/the_target)
 	if(see_invisible < the_target.invisibility)
