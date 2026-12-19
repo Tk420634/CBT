@@ -79,7 +79,8 @@
 /obj/machinery/door/firedoor/power_change()
 	if(powered(power_channel))
 		stat &= ~NOPOWER
-		latetoggle()
+		spawn(0)
+			latetoggle()
 	else
 		stat |= NOPOWER
 

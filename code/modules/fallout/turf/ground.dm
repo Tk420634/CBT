@@ -471,9 +471,7 @@ GLOBAL_LIST_INIT(salvage_spawn_list, list(
 
 GLOBAL_LIST_INIT(nest_spawn_list, list(
 	/obj/effect/decal/cleanable/dirt/dust = 15,
-	/obj/structure/nest/gecko = 5,
-	/obj/structure/nest/radroach = 5,
-	/obj/structure/nest/molerat = 5,
+	/obj/structure/nest/ghoul = 15
 	))
 
 GLOBAL_LIST_INIT(junk_type_weighted, list(

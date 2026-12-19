@@ -307,6 +307,11 @@
 	icon_state = "westerndress"
 	inhand_icon_state = "westerndress"
 
+/obj/item/clothing/under/dress/coyote/diner/mint
+	name = "diner dress, mint"
+	icon_state = "dinerdress-mint"
+	inhand_icon_state = "dinerdress-mint"
+
 /obj/item/clothing/under/dress/coyote/housewifedress50s
 	name = "50s style dress"
 	desc = "Fancy checkered yellow dress with small shoulder puffs."
