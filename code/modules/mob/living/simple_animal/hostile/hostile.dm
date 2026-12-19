@@ -283,22 +283,19 @@
 				addtimer(cb, (i - 1)*sidestep_delay)
 		else //Otherwise randomize it to make the players guessing.
 			addtimer(cb,rand(1,SSnpcpool.wait))
-	if(my_target)
-		InterruptAttractionMovement()
-
-/mob/living/simple_animal/hostile/AutomateAttraction()
-	if(!..())
-		return
-	vision_mult_active_until = world.time + vision_mult_duration
+	if(ismob(my_target))
+		KillAttraction()
 
 /mob/living/simple_animal/hostile/AttractionAct(atom/target_origin, intensity, max_range, duration)
 	if(health <= 0)
 		return
 	if(get_target())
-		InterruptAttractionMovement()
 		return FALSE
+	. = ..()
+	if(!.)
+		return
 	do_alert_animation(src)
-	return ..()
+	return TRUE
 
 /mob/living/simple_animal/hostile/toggle_ai(togglestatus)
 	. = ..()
@@ -404,9 +401,12 @@
 
 /mob/living/simple_animal/hostile/proc/ListTargets()//Step 1, find out what we can see
 	var/atom/origin = get_origin()
+	var/atom/my_target = get_target()
 	var/v_range = get_vision_range()
 	if(!search_objects)
 		. = hearers(v_range, origin) - src //Remove self
+		if(my_target)
+			. += my_target
 
 		var/static/hostile_machines = typecacheof(list(/obj/machinery/porta_turret, /obj/mecha, /obj/item/electronic_assembly))
 
@@ -443,7 +443,9 @@
 					priority_targets += A
 				. += A
 				continue
-		var/Target = PickTarget(., priority_targets)
+		if(!LAZYLEN(.) && !LAZYLEN(priority_targets))
+			return
+		var/Target = PickTarget(., priority_targets) || get_target()
 		GiveTarget(Target)
 		COOLDOWN_START(src, sight_shoot_delay, sight_shoot_delay_time)
 		return Target //We now have a targettte
@@ -466,10 +468,10 @@
 
 /mob/living/simple_animal/hostile/proc/PickTarget(list/Targets, list/priority)//Step 3, pick amongst the possible, attackable targets
 	var/atom/my_target = get_target()
+	var/atom/origin = get_origin()
 	if(my_target != null)//If we already have a targette, but are told to pick again, calculate the lowest distance between all possible, and pick from the lowest distance targets
 		for(var/pos_targ in Targets)
 			var/atom/A = pos_targ
-			var/atom/origin = get_origin()
 			var/target_dist = get_dist(origin, my_target)
 			var/possible_target_distance = get_dist(origin, A)
 			if(target_dist < possible_target_distance)
@@ -487,7 +489,6 @@
 /mob/living/simple_animal/hostile/CanAttack(atom/the_target)//Can we actually attack a possible targette?
 	if(!the_target || the_target.type == /atom/movable/lighting_object || isturf(the_target)) // bail out on invalids
 		return FALSE
-
 	if(ismob(the_target)) //Target is in godmode, ignore it.
 		var/mob/M = the_target
 		if(M.ignore_faction)
@@ -563,6 +564,9 @@
 	return FALSE
 
 /mob/living/simple_animal/hostile/proc/GiveTarget(new_target)//Step 4, give us our selected targette
+	var/atom/prev_target = get_target()
+	if(prev_target == new_target)
+		return // shush
 	add_target(new_target)
 	LosePatience()
 	if(get_target() != null)
@@ -614,14 +618,19 @@
 		return 0
 	var/atom/my_target = get_target()
 	if(!my_target || !CanAttack(my_target))
-		LoseTarget()
-		return 0
-	var/atom/origin = get_origin()
-	if(!(my_target in possible_targets))
-		if(FrustrateTarget())
+		if(current_attraction)
+			var/atom/att = current_attraction.GetTarget()
+			if(att && get_dist(src, att) < 3)
+				KillAttraction()
+				LoseTarget()
+				return 0
+			else
+				GiveTarget(att)
+				my_target = get_target()
+		else
+			LoseTarget()
 			return 0
-	else
-		ClearFrustration()
+	var/atom/origin = get_origin()
 	if(get_dist(src, my_target) <= max_tracking_range)
 		var/turf/T = get_turf(src)
 		if(my_target.z != T.z)
@@ -678,7 +687,7 @@
 	frustration_total = 0
 	last_frustration = 0
 
-/mob/living/simple_animal/hostile/proc/Goto(targette, delay, minimum_distance)
+/mob/living/simple_animal/hostile/Goto(targette, delay, minimum_distance)
 	var/atom/my_target = get_target()
 	if(my_target == targette)
 		approaching_target = TRUE
@@ -760,9 +769,10 @@
 		return TRUE
 	vision_range = aggroed_vision_range
 	var/atom/my_target = get_target()
-	if(my_target && LAZYLEN(emote_taunt) && prob(taunt_chance))
-		INVOKE_ASYNC(src,PROC_REF(emote), "me", EMOTE_VISIBLE, "[pick(emote_taunt)] at [my_target].")
-		taunt_chance = max(taunt_chance-7,2)
+	if(ismob(my_target))
+		if(LAZYLEN(emote_taunt) && prob(taunt_chance))
+			INVOKE_ASYNC(src,PROC_REF(emote), "me", EMOTE_VISIBLE, "[pick(emote_taunt)] at [my_target].")
+			taunt_chance = max(taunt_chance-7,2)
 	if(LAZYLEN(emote_taunt_sound))
 		var/taunt_choice = pick(emote_taunt_sound)
 		playsound(loc, taunt_choice, 50, 0, vary = FALSE, frequency = SOUND_FREQ_NORMALIZED(sound_pitch, vary_pitches[1], vary_pitches[2]))
@@ -1079,7 +1089,7 @@
 
 /mob/living/simple_animal/hostile/consider_wakeup()
 	..()
-	var/list/tlist
+	// var/list/tlist
 	var/turf/T = get_turf(src)
 
 	if (!T)
@@ -1089,9 +1099,9 @@
 		toggle_ai(AI_Z_OFF)
 		return
 
-	tlist = ListTargetsLazy(T.z)
+	// tlist = ListTargetsLazy(T.z)
 
-	if(AIStatus == AI_IDLE && tlist.len)
+	if(AIStatus == AI_IDLE)
 		toggle_ai(AI_ON)
 
 /mob/living/simple_animal/hostile/proc/ListTargetsLazy(_Z)//Step 1, find out what we can see
@@ -1109,7 +1119,6 @@
 /mob/living/simple_animal/hostile/proc/handle_target_del(datum/source)
 	SIGNAL_HANDLER
 	unset_target()
-	LoseTarget()
 
 /mob/living/simple_animal/hostile/proc/unset_target()
 	var/atom/my_target = get_target()
@@ -1121,12 +1130,16 @@
 	return GET_WEAKREF(target)
 
 /mob/living/simple_animal/hostile/proc/add_target(new_target)
-	unset_target()
+	var/atom/prev_target = get_target()
 	if(!new_target)
+		unset_target()
 		return
-	target = WEAKREF(new_target)
-	InterruptAttractionMovement()
-	RegisterSignal(target, COMSIG_PARENT_QDELETING,PROC_REF(handle_target_del), TRUE)
+	if(prev_target != new_target)
+		unset_target()
+		target = WEAKREF(new_target)
+		if(ismob(new_target))
+			KillAttraction()
+		RegisterSignal(target, COMSIG_PARENT_QDELETING,PROC_REF(handle_target_del), TRUE)
 
 /mob/living/simple_animal/hostile/proc/queue_unbirth()
 	SSidlenpcpool.add_to_culling(src)
