@@ -22,6 +22,7 @@ class LinkServer {
   constructor() {
     logger.log('setting up');
     this.wss = null;
+    this.hotUpdate = null;
     this.setupWebSocketLink();
     this.setupHttpLink();
   }
@@ -32,6 +33,9 @@ class LinkServer {
     this.wss = new WebSocket.Server({ port });
     this.wss.on('connection', ws => {
       logger.log('client connected');
+      if (this.hotUpdate) {
+        this.sendMessage(ws, { ...this.hotUpdate, snapshot: true });
+      }
       ws.on('message', json => {
         const msg = deserializeObject(json);
         this.handleLinkMessage(ws, msg);
@@ -100,6 +104,11 @@ class LinkServer {
 
   sendMessage(ws, msg) {
     ws.send(JSON.stringify(msg));
+  }
+
+  publishHotUpdate(hash) {
+    this.hotUpdate = { type: 'hotUpdate', hash };
+    this.broadcastMessage(this.hotUpdate);
   }
 
   broadcastMessage(msg) {

@@ -92,7 +92,6 @@ SUBSYSTEM_DEF(npcpool)
 /datum/wander_attractor/Destroy()
 	var/mob/living/simple_animal/SA = GET_WEAKREF(owner)
 	if(SA)
-		SA.InterruptAttractionMovement()
 		SA.current_attraction = null
 	owner = null
 	. = ..()
