@@ -91,13 +91,12 @@
 	casing_eject_sound =            'sound/weapons/biblically_accurate_guns/bolt_casing_eject.ogg'
 	empty_casing_eject_sound =      'sound/weapons/biblically_accurate_guns/bolt_casing_eject_empty.ogg'
 
-	fire_sound = 'sound/f13weapons/shotgun.ogg'
 	init_recoil = SHOTGUN_RECOIL(1, 1)
 	init_firemodes = list(
 		/datum/firemode/bolt_using/pump_action
 	)
-		spawnwithmagazine = TRUE
-	can_load_magazine_through_bolt = TRUE
+	spawnwithmagazine = TRUE
+	can_load_magazine_through_bolt = TRUE 
 
 /obj/item/gun/ballistic/shotgun/blow_up(mob/user)
 	. = 0
@@ -105,11 +104,7 @@
 		process_fire(user, user, FALSE)
 		. = 1
 
-////////////////////////////////
-// AUTOMATIC SHOTGUN TEMPLATE //
-////////////////////////////////
-
-/obj/item/gun/ballistic/shotgun/automatic/update_icon_state()
+/obj/item/gun/ballistic/shotgun/update_icon_state()
 	var/bolt_open = bolt_state == GBOLT_OPEN
 	if(bolt_open)
 		icon_state = "[initial(icon_state)]-e"

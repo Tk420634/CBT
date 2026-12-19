@@ -85,6 +85,11 @@
 	var/speedloader_sound =          'sound/weapons/ba_revolver/speedloader_act.ogg'
 	var/eject_all_sound =            'sound/weapons/ba_revolver/eject_multiple.ogg'
 	var/eject_all_no_shells_sound =  'sound/weapons/ba_revolver/eject_multiple_no_shells.ogg'
+	/// If true, when the gun is open, it'll display a different sprite
+	/// format: "[default icon state]-e", see line 911ish
+	var/uses_open_sprites = FALSE
+	/// whether the sprite has been rotated through the whole gun being open thing
+	var/turnt = FALSE
 	equipsound = 'sound/f13weapons/equipsounds/pistolequip.ogg'
 
 /obj/item/gun/ballistic/revolver/Initialize()
@@ -149,6 +154,7 @@
 			speedloader_sound =          'sound/weapons/ba_revolver/speedloader_act.ogg'
 			eject_all_sound =            'sound/weapons/ba_revolver/shotgun_casing_eject.ogg'
 			eject_all_no_shells_sound =  'sound/weapons/ba_revolver/shotgun_casing_eject.ogg'
+			uses_open_sprites = TRUE
 
 /obj/item/gun/ballistic/revolver/mouse_wheel_signal_handler(
 	mob/living/user,
@@ -904,14 +910,30 @@
 	if(eject_style == REV_EJECT_SINGLE)
 		. += ", \[ \] - Round that can be ejected."
 
-
+/obj/item/gun/ballistic/revolver/update_icon_state()
+	if(uses_open_sprites)
+		var/state = "[initial(icon_state)]"
+		if(loader_exposed)
+			state += "-e"
+		icon_state = state
+	else
+		if(loader_exposed)
+			if(!turnt)
+				var/matrix/M = transform
+				M = M.Turn(45)
+				transform = M
+				turnt = TRUE
+		else
+			if(turnt)
+				transform = initial(transform)
+				turnt = FALSE
 
 /obj/item/gun/ballistic/revolver/debug
 	name = "Debug Revolver"
 	desc = "This is a really cool gun! Its here to test revolvery things! Dan is cool!"
 	icon_state = "357colt"
 	inhand_icon_state = "357colt"
-	mag_type = /obj/item/ammo_box/magazine/internal/cylinder/rev357
+	mag_type = /obj/item/ammo_box/magazine/internal/cylinder/a38
 	weapon_class = WEAPON_CLASS_SMALL
 	weapon_weight = GUN_ONE_HAND_AKIMBO
 	damage_multiplier = GUN_EXTRA_DAMAGE_0
@@ -920,14 +942,14 @@
 	)
 	fire_sound = 'sound/f13weapons/357magnum.ogg'
 	kind = REVKIND_SWINGOUT_DOUBLE_ACTION
-
+/* deprecated, fuzguns
 /obj/item/gun/ballistic/revolver/debug/Initialize()
 	. = ..()
 	new /obj/item/ammo_box/a357box(get_turf(src))
 	new /obj/item/ammo_box/a357(get_turf(src))
 	new /obj/item/ammo_box/a357(get_turf(src))
 	new /obj/item/ammo_box/a357(get_turf(src))
-
+*/
 /obj/item/gun/ballistic/revolver/debug/single_action
 	name = "Debug Single-Action Revolver"
 	desc = "This is a single action gun that demonstrates the single-load style of revolver. Fuzzy's got a cute butt!"
@@ -953,7 +975,7 @@
 	righthand_file = 'icons/fallout/onmob/weapons/guns_righthand.dmi'
 	icon_state = "widowmaker"
 	inhand_icon_state = "shotgundouble"
-	mag_type = /obj/item/ammo_box/magazine/internal/shot/dual
+	mag_type = /obj/item/ammo_box/magazine/internal/cylinder/a38
 	weapon_class = WEAPON_CLASS_CARBINE
 	weapon_weight = GUN_TWO_HAND_ONLY
 	damage_multiplier = GUN_EXTRA_DAMAGE_0

@@ -472,6 +472,13 @@ ATTACHMENTS
 	if(!can_shoot())
 		dont_shoot(user)
 		return
+	
+	if(weapon_weight == GUN_TWO_HAND_ONLY)
+		if(!wielded || !istype(user.get_inactive_held_item(), /obj/item/twohanded/offhand))
+			wield(user)
+			if(!wielded || !istype(user.get_inactive_held_item(), /obj/item/twohanded/offhand))
+				to_chat(user, span_alert("Oh no, you can't seem to wield [src] to fire it! Clear your other hand~"))
+				return
 
 	var/point_blank = flag // flag means we're adjacent to the target
 	if(point_blank) //It's adjacent, is the user, or is on the user's person
@@ -1854,7 +1861,7 @@ GLOBAL_LIST_INIT(gun_yeet_words, list(
 
 
 
-
+/* deprecated, fuzguns
 /obj/item/storage/backpack/debug_gun_hobo
 	name = "Bag of Gunstuff 4 hobos"
 	desc = "Cool shit for testing various guns!"
@@ -1932,6 +1939,7 @@ GLOBAL_LIST_INIT(gun_yeet_words, list(
 	new /obj/item/gun/ballistic/automatic/shotgun/pancor(src)
 	new /obj/item/ammo_box/magazine/d12g/buck(src)
 	new /obj/item/ammo_box/magazine/d12g/buck(src)
+*/
 
 //Reload hotkey stuff
 /obj/item/gun/proc/Reload(mob/user)

@@ -7,7 +7,7 @@ GLOBAL_LIST_EMPTY(gun_accepted_casings)
 	icon_state = "pistol"
 	weapon_class = null
 	var/spawnwithmagazine = TRUE
-	var/mag_type = /obj/item/ammo_box/magazine/m10mm/adv //Removes the need for max_ammo and caliber 
+	var/mag_type = /obj/item/ammo_box/magazine/a9mm/fifteen //Removes the need for max_ammo and caliber 
 	var/init_mag_type = null
 	var/list/extra_mag_types = list()
 	/// List of mags accepted by the gun
@@ -301,6 +301,9 @@ GLOBAL_LIST_EMPTY(gun_accepted_casings)
 	if(!magazine.fixed_mag)
 		if(!can_load_magazine_through_bolt)
 			return FALSE
+	if(magazine.fixed_mag)
+		if(can_load_magazine_through_bolt)
+			return TRUE
 	var/datum/firemode/my_mode = get_current_firemode()
 	if(my_mode.bolt_ignore)
 		return TRUE // load it anyway
@@ -637,7 +640,9 @@ GLOBAL_LIST_EMPTY(gun_accepted_casings)
 	if(!check_loading(user, TRUE))
 		return FALSE
 	// eject and remember the old mag, if any (and toss on the ground)
-	var/obj/item/ammo_box/oldmag = eject_magazine(user, FALSE, TRUE) //stop ejecting perfectly good shells!
+	var/obj/item/ammo_box/oldmag = eject_magazine(user, FALSE, TRUE, TRUE) //stop ejecting perfectly good shells!
+	if(oldmag)
+		return
 	if(!load_into_gun_delay(user, A))
 		to_chat(user, span_alert("You were interrupted!"))
 		return FALSE
@@ -646,11 +651,11 @@ GLOBAL_LIST_EMPTY(gun_accepted_casings)
 		to_chat(user, span_warning("You cannot seem to get \the [new_mag] to go in there!"))
 		return FALSE
 	magazine = new_mag
-	if(oldmag)
-		if(user.put_in_hands(oldmag) && get_dist(user, oldmag) <= 1)
-			to_chat(user, span_notice("You load \a [new_mag] into \the [src], keeping hold of the old one."))
-		else
-			to_chat(user, span_notice("You load \a [new_mag] into \the [src]."))
+	// if(oldmag)
+		// if(user.put_in_hands(oldmag) && get_dist(user, oldmag) <= 1)
+		// 	to_chat(user, span_notice("You load \a [new_mag] into \the [src], keeping hold of the old one."))
+		// else
+	to_chat(user, span_notice("You load \a [new_mag] into \the [src]."))
 
 	if(magazine.ammo_count())
 		playsound(src, "gun_insert_full_magazine", 70, FALSE)
@@ -718,6 +723,8 @@ GLOBAL_LIST_EMPTY(gun_accepted_casings)
 		to_chat(user, span_alert("You can't seem to fit \the [mag_to_check] into \the [src]."))
 
 /obj/item/gun/ballistic/proc/eject_magazine(mob/living/user, put_it_in_their_hand, makesound, maketext)
+	if(!istype(magazine))
+		return FALSE
 	if(magazine.fixed_mag)
 		return FALSE
 	if(!remove_magazine_delay(user))
@@ -1047,7 +1054,7 @@ GLOBAL_LIST_EMPTY(gun_accepted_casings)
 // 	return TRUE
 
 /////////// DEBUG STUFF
-
+/* deprecated, fuzguns
 /obj/item/storage/debug/debug_ballistic_clutch
 	name = "Bag of Debug Ballistic Stuff"
 	desc = "A cool bag of guns to test guns and gun stuff!!!"
@@ -1156,6 +1163,6 @@ GLOBAL_LIST_EMPTY(gun_accepted_casings)
 	init_firemodes = list(
 		/datum/firemode/open_bolt/automatic
 	)
-
+*/
 
 

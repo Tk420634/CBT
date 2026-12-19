@@ -9,6 +9,8 @@
 /obj/item/ammo_casing/a223
 	name = "handloaded .223 bullet casing"
 	desc = "A low-grade .223 bullet casing."
+	icon = 'modular_coyote/icons/objects/c13ammo.dmi'
+	icon_state = "small-casing"
 	caliber = CALIBER_223
 	projectile_type = /obj/item/projectile/bullet/a223
 	material_class = BULLET_IS_LIGHT_RIFLE
@@ -40,33 +42,40 @@
 
 /obj/item/projectile/bullet/a223
 	name = ".223 bullet"
-	damage = BULLET_DAMAGE_RIFLE_223_HANDLOAD //36
-	damage_list = list("30" = 30, "36" = 30, "40" = 30, "41" = 2, "42" = 2, "43" = 2, "44" = 2, "45" = 1, "50" = 0.5, "55" = 0.5)
-	stamina = BULLET_STAMINA_RIFLE_223
+	damage = BULLET_DAMAGE_RIFLE_SMALL_HANDLOAD // 40
+	damage_list_is_mult = TRUE
+	damage_list = list("1" = 30, "0.9" = 30, "1.1" = 30, "1.5" = 2, "1.45" = 2, "1.3" = 2, "1.4" = 2, "1.55" = 1, "2" = 0.5, "3" = 0.5)
+	stamina = BULLET_STAMINA_RIFLE_SMALL
 	spread = BULLET_SPREAD_HANDLOAD
-	recoil = BULLET_RECOIL_RIFLE_223
+	recoil = BULLET_RECOIL_RIFLE_SMALL_HANDLOAD
 
-	wound_bonus = BULLET_WOUND_RIFLE_223
-	bare_wound_bonus = BULLET_WOUND_RIFLE_223_NAKED_MULT
+	wound_bonus = BULLET_WOUND_RIFLE_SMALL_HANDLOAD
+	bare_wound_bonus = BULLET_WOUND_RIFLE_SMALL_NAKED_MULT
 	wound_falloff_tile = BULLET_WOUND_FALLOFF_RIFLE_LIGHT
 
-	pixels_per_second = BULLET_SPEED_RIFLE_223
+	pixels_per_second = BULLET_SPEED_RIFLE_SMALL_HANDLOAD
 	damage_falloff = BULLET_FALLOFF_DEFAULT_RIFLE_LIGHT
 
 /obj/item/projectile/bullet/a223/q2
-	damage = BULLET_DAMAGE_RIFLE_223_SURPLUS
+	damage = BULLET_DAMAGE_RIFLE_SMALL_STANDARD
 	spread = BULLET_SPREAD_SURPLUS
+	recoil = BULLET_RECOIL_RIFLE_SMALL_STANDARD
+	wound_bonus = BULLET_WOUND_RIFLE_SMALL_STANDARD
+	pixels_per_second = BULLET_SPEED_RIFLE_SMALL_STANDARD
 
 /obj/item/projectile/bullet/a223/q3
-	damage = BULLET_DAMAGE_RIFLE_223_MATCH
+	damage = BULLET_DAMAGE_RIFLE_SMALL_MATCH
 	spread = BULLET_SPREAD_MATCH
+	recoil = BULLET_RECOIL_RIFLE_SMALL_MATCH
+	wound_bonus = BULLET_WOUND_RIFLE_SMALL_MATCH
+	pixels_per_second = BULLET_SPEED_RIFLE_SMALL_MATCH
 
 ///////////////ammo box///////////////
 
 /obj/item/ammo_box/a223
 	name = ".223 ammo box (handload)"
 	icon = 'icons/fallout/objects/guns/ammo.dmi'
-	icon_state = "556box"
+	icon_state = "ammobox"
 	multiple_sprites = 2
 	caliber = list(CALIBER_223)
 	ammo_type = /obj/item/ammo_casing/a223
