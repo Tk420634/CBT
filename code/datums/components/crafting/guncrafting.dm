@@ -366,8 +366,8 @@
 				if(do_after(user,5,target = src))
 					salvage_thingy.make_loot(user, get_turf(src))
 				else
-					break
 					baggy.in_use = FALSE
+					break
 			baggy.in_use = FALSE
 
 /obj/machinery/workbench/advanced

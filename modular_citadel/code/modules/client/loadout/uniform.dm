@@ -2465,6 +2465,12 @@
 	path = /obj/item/clothing/under/dress/coyote/western
 	subcategory = LOADOUT_SUBCATEGORY_UNIFORM_DRESSES
 
+/datum/gear/uniform/coy/diner/mint
+	name = "diner dress, mint"
+	cost = 0
+	path = /obj/item/clothing/under/dress/coyote/diner/mint
+	subcategory = LOADOUT_SUBCATEGORY_UNIFORM_DRESSES
+
 /datum/gear/uniform/coy/redpristess
 	name = "red robe dress"
 	cost = 0

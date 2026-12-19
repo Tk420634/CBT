@@ -61,3 +61,12 @@
 	fitted = NO_FEMALE_UNIFORM
 	can_adjust = TRUE
 
+/obj/item/clothing/under/dress/diner/mint
+	name = "diner dress, mint"
+	desc = "A mint green colored diner dress with short skirt."
+	icon = 'modular_coyote/icons/objects/clothing/under/misc.dmi'
+	mob_overlay_icon = 'modular_coyote/icons/mob/clothing/under/misc.dmi'
+	icon_state = "browndress"
+	body_parts_covered = CHEST|GROIN
+	fitted = NO_FEMALE_UNIFORM
+	can_adjust = TRUE

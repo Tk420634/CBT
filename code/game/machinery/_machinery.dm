@@ -146,7 +146,8 @@ Class Procs:
 	if(ispath(circuit, /obj/item/circuitboard))
 		circuit = new circuit
 		circuit.apply_default_parts(src)
-	power_change()
+	spawn(0)
+		power_change()
 	RegisterSignal(src, COMSIG_ENTER_AREA,PROC_REF(power_change))
 
 	if (occupant_typecache)
