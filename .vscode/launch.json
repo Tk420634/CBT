@@ -1,11 +1,25 @@
 {
 	"version": "0.2.0",
 	"configurations": [
+		
 		{
 			"type": "byond",
 			"request": "launch",
 			"name": "Launch DreamSeeker",
 			"preLaunchTask": "Build All",
+			"dmb": "${workspaceFolder}/${command:CurrentDMB}"
+		},
+		{
+			"type": "byond",
+			"request": "launch",
+			"name": "Launch DreamSeeker (Small Map)",
+			"preLaunchTask": "Build All (Small Map)",
+			"dmb": "${workspaceFolder}/${command:CurrentDMB}"
+		},
+		{
+			"type": "byond",
+			"request": "launch",
+			"name": "Launch DreamSeeker (No Build)",
 			"dmb": "${workspaceFolder}/${command:CurrentDMB}"
 		},
 		{
