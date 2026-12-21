@@ -105,21 +105,29 @@
 	if(!fexists(filename))
 		if(error_if_missing)
 			log_world("map_config not found: [filename]")
+			message_admins("map_config not found: [filename]")
+			stack_trace("map_config not found: [filename]")
 		return
 
 	var/json = wrap_file(filename)
 	if(!json)
 		log_world("Could not open map_config: [filename]")
+		message_admins("Could not open map_config: [filename]")
+		stack_trace("Could not open map_config: [filename]")
 		return
 
 	json = file2text(json)
 	if(!json)
 		log_world("map_config is not text: [filename]")
+		message_admins("map_config is not text: [filename]")
+		stack_trace("map_config is not text: [filename]")
 		return
 
 	json = json_decode(json)
 	if(!json)
 		log_world("map_config is not json: [filename]")
+		message_admins("map_config is not json: [filename]")
+		stack_trace("map_config is not json: [filename]")
 		return
 
 	config_filename = filename
@@ -134,15 +142,21 @@
 	if (istext(map_file))
 		if (!fexists("_maps/[map_path]/[map_file]"))
 			log_world("Map file ([map_path]/[map_file]) does not exist!")
+			message_admins("Map file ([map_path]/[map_file]) does not exist!")
+			stack_trace("Map file ([map_path]/[map_file]) does not exist!")
 			return
 	// "map_file": ["Lower.dmm", "Upper.dmm"]
 	else if (islist(map_file))
 		for (var/file in map_file)
 			if (!fexists("_maps/[map_path]/[file]"))
 				log_world("Map file ([map_path]/[file]) does not exist!")
+				message_admins("Map file ([map_path]/[file]) does not exist!")
+				stack_trace("Map file ([map_path]/[file]) does not exist!")
 				return
 	else
 		log_world("map_file missing from json!")
+		message_admins("map_file missing from json!")
+		stack_trace("map_file missing from json!")
 		return
 
 	if (islist(json["shuttles"]))
@@ -152,6 +166,8 @@
 			shuttles[key] = value
 	else if ("shuttles" in json)
 		log_world("map_config shuttles is not a list!")
+		message_admins("map_config shuttles is not a list!")
+		stack_trace("map_config shuttles is not a list!")
 		return
 
 	if (islist(json["added_jobs"]))
@@ -160,6 +176,8 @@
 			LAZYADD(added_jobs,key)
 	else if ("added_jobs" in json)
 		log_world("map_config added jobs is not a list! fuck!!")
+		message_admins("map_config added jobs is not a list! fuck!!")
+		stack_trace("map_config added jobs is not a list! fuck!!")
 		return
 
 	if (islist(json["removed_jobs"]))
@@ -168,6 +186,8 @@
 			LAZYADD(removed_jobs,key)
 	else if ("removed_jobs" in json)
 		log_world("map_config removed jobs is not a list!")
+		message_admins("map_config removed jobs is not a list!")
+		stack_trace("map_config removed jobs is not a list!")
 		return
 
 	traits = json["traits"]
@@ -181,6 +201,8 @@
 	// "traits": null or absent -> default
 	else if (!isnull(traits))
 		log_world("map_config traits is not a list!")
+		message_admins("map_config traits is not a list!")
+		stack_trace("map_config traits is not a list!")
 		return
 
 	var/temp = json["space_ruin_levels"]
@@ -188,6 +210,8 @@
 		space_ruin_levels = temp
 	else if (!isnull(temp))
 		log_world("map_config space_ruin_levels is not a number!")
+		message_admins("map_config space_ruin_levels is not a number!")
+		stack_trace("map_config space_ruin_levels is not a number!")
 		return
 
 	temp = json["space_empty_levels"]
@@ -195,6 +219,8 @@
 		space_empty_levels = temp
 	else if (!isnull(temp))
 		log_world("map_config space_empty_levels is not a number!")
+		message_admins("map_config space_empty_levels is not a number!")
+		stack_trace("map_config space_empty_levels is not a number!")
 		return
 
 	if("station_ruin_budget" in json)
@@ -205,6 +231,8 @@
 		year_offset = temp
 	else if (!isnull(temp))
 		log_world("map_config year_offset is not a number!")
+		message_admins("map_config year_offset is not a number!")
+		stack_trace("map_config year_offset is not a number!")
 		return
 
 	if ("minetype" in json)
