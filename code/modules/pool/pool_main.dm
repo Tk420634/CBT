@@ -44,10 +44,12 @@
 	layer = ABOVE_MOB_LAYER
 	anchored = TRUE
 	resistance_flags = INDESTRUCTIBLE
+	plane = -3
 
 /obj/effect/overlay/water/top
 	icon_state = "top"
 	layer = BELOW_MOB_LAYER
+	plane = -5
 
 // Mousedrop hook to normal turfs to get out of pools.
 /turf/open/MouseDrop_T(atom/from, mob/living/user)

@@ -626,7 +626,6 @@ GLOBAL_LIST_INIT(junk_type_weighted, list(
 
 /turf/open/indestructible/ground/outside/snow
 	initial_gas_mix = "o2=22;n2=82;TEMP=285"
-	name = "snow"
 	icon = 'icons/turf/snow.dmi'
 	desc = "Looks cold."
 	icon_state = "snow"
@@ -650,6 +649,32 @@ GLOBAL_LIST_INIT(junk_type_weighted, list(
 			ChangeTurf(baseturfs)
 
 /////////////////////////////////////////////////////////
+
+/turf/open/indestructible/ground/outside/snow/celianna
+	name = "snow"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB1.dmi'
+	icon_state = "Snow"
+
+
+
+
+/turf/open/indestructible/ground/outside/snow/celianna/m4
+	icon_state = "SnowRockMound4"
+
+/turf/open/indestructible/ground/outside/snow/celianna/m5
+	icon_state = "SnowRockMound5"
+
+/turf/open/indestructible/ground/outside/snow/celianna/m6
+	icon_state = "SnowRockMound6"
+
+/turf/open/indestructible/ground/outside/snow/celianna/m7
+	icon_state = "SnowRockMound7"
+
+/turf/open/indestructible/ground/outside/snow/celianna/m8
+	icon_state = "SnowRockMound8"
+
+/turf/open/indestructible/ground/outside/snow/celianna/m9
+	icon_state = "SnowRockMound9"
 
 #define SHROOM_SPAWN_GROUND	1
 
@@ -1015,3 +1040,188 @@ GLOBAL_LIST_INIT(junk_type_weighted, list(
 	icon = 'icons/turf/floors/bamboo_mat.dmi'
 	icon_state = "mat-0"
 	base_icon_state = "mat"
+
+//celianna floors
+
+/turf/open/indestructible/ground/outside/celianna/tanstone
+	name = "tan stone"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "TanStone"
+
+/turf/open/indestructible/ground/outside/celianna/tanstone2
+	name = "tan stone"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "TanStone2"
+
+/turf/open/indestructible/ground/outside/celianna/greystone
+	name = "grey stone"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "GreyStone"
+
+/turf/open/indestructible/ground/outside/celianna/sandstone
+	name = "sandstone"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "SandStone"
+
+/turf/open/indestructible/ground/outside/celianna/stonetile
+	name = "stone tile"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "StoneTile"
+
+/turf/open/indestructible/ground/outside/celianna/ruintile
+	name = "ruined tile"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "RuinTile"
+
+/turf/open/indestructible/ground/outside/celianna/darkstone
+	name = "dark stone"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "DarkStone"
+
+/turf/open/indestructible/ground/outside/celianna/grass
+	name = "grass"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "Grass"
+
+/turf/open/indestructible/ground/outside/celianna/sand
+	name = "sand"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "Sand"
+
+/turf/open/indestructible/ground/outside/celianna/lavarock
+	name = "lava rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "LavaRock"
+
+/turf/open/indestructible/ground/outside/celianna/lavastone
+	name = "lava stone"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "LavaStone"
+
+/turf/open/indestructible/ground/outside/celianna/tantile
+	name = "tan tile"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "TanTile"
+
+/turf/open/indestructible/ground/outside/celianna/whitetile
+	name = "white tile"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "WhiteTile"
+
+/turf/open/indestructible/ground/outside/celianna/darkandredtile
+	name = "black and red tile"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "DarkandRed_Tile"
+
+/turf/open/indestructible/ground/outside/celianna/blackpolishtile
+	name = "polished black tile"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "BlackPolish_Tile"
+
+/turf/open/indestructible/ground/outside/celianna/oldtile
+	name = "old tile"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "OldTile"
+
+/turf/open/indestructible/ground/outside/celianna/corncarpet
+	name = "woven flooring"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "CornCarpet"
+
+/turf/open/indestructible/ground/outside/celianna/redcarpet
+	name = "red carpet"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "RedCarpet"
+
+/turf/open/indestructible/ground/outside/celianna/woodboards
+	name = "wood planks"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "WoodBoards"
+
+/turf/open/indestructible/ground/outside/celianna/blackstone
+	name = "dark stone"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "BlackStone"
+
+/turf/open/indestructible/ground/outside/celianna/redwoodtile
+	name = "red wood tile"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "RedWoodTile"
+
+/turf/open/indestructible/ground/outside/celianna/darkruintile
+	name = "dark ruined tile"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "DarkRuinTile"
+
+/turf/open/indestructible/ground/outside/celianna/darkwoodpanel
+	name = "dark wood paneling"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "DarkWoodPanel"
+
+/turf/open/indestructible/ground/outside/celianna/redwoodpanel
+	name = "red wood paneling"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "RedWoodPanel"
+
+/turf/open/indestructible/ground/outside/celianna/whitestonebricks
+	name = "stone bricks"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "DesighedWhiteStone"
+
+/turf/open/indestructible/ground/outside/celianna/glassystone
+	name = "glassy stone"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "GlassStone"
+
+/turf/open/indestructible/ground/outside/celianna/grungytile
+	name = "grungy tile"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "Tile"
+
+/turf/open/indestructible/ground/outside/celianna/largewoodpanel
+	name = "wood panels"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "LargeWoodPanel1"
+
+/turf/open/indestructible/ground/outside/celianna/largewoodpanel2
+	name = "wood panels"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "LargeWoodPanel2"
+
+/turf/open/indestructible/ground/outside/celianna/nailedtile
+	name = "wood panels"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "NailedTile"
+
+/turf/open/indestructible/ground/outside/celianna/nailedtiletan
+	name = "wood panels"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "NailedTan"
+
+/turf/open/indestructible/ground/outside/celianna/redwoodpanel
+	name = "wood panels"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "RedWood"
+
+/turf/open/indestructible/ground/outside/celianna/brightwoodpanel
+	name = "wood panels"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "BrightWood"
+
+/turf/open/indestructible/ground/outside/celianna/largetanwood1
+	name = "wood panels"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "LargeTanWood1"
+
+/turf/open/indestructible/ground/outside/celianna/largetanwood2
+	name = "wood panels"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "LargeTanWood2"
+
+
+
+
+
+
+
+

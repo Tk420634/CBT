@@ -257,3 +257,55 @@
 
 /obj/structure/stairs/rockpile/brickpile/west
 	dir = WEST
+
+//Celianna stairs
+/obj/structure/stairs/celianna/grass
+	name = "natural stairs"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "Large_GrassStairs1"
+
+/obj/structure/stairs/celianna/grass2
+	name = "natural stairs"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "Large_GrassStairs2"
+
+/obj/structure/stairs/celianna/grass3
+	name = "natural stairs"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "Large_GrassStairs3"
+
+/obj/structure/stairs/celianna/grass4
+	name = "natural stairs"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "Large_GrassStairs4"
+
+/obj/structure/stairs/celianna/stone
+	name = "natural stairs"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "Large_StoneStairs1"
+
+/obj/structure/stairs/celianna/stone2
+	name = "natural stairs"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "Large_StoneStairs2"
+
+/obj/structure/stairs/celianna/stone3
+	name = "natural stairs"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "Large_StoneStairs3"
+
+/obj/structure/stairs/celianna/stone4
+	name = "natural stairs"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "Large_StoneStairs4"
+
+/obj/structure/stairs/celianna/dirt
+	name = "natural stairs"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "Large_DirtStairs1"
+
+/obj/structure/stairs/celianna/dirt2
+	name = "natural stairs"
+	icon = 'modular_coyote/icons/turfs/celianna_TileA5.dmi'
+	icon_state = "Large_DirtStairs2"
+

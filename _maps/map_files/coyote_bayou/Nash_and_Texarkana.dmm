@@ -461,7 +461,6 @@
 /obj/machinery/light{
 	dir = 4
 	},
-/obj/item/locked_box/weapon/melee/tier3_5,
 /turf/open/floor/plasteel/f13{
 	icon_state = "yellowrustysolid"
 	},
@@ -2194,12 +2193,6 @@
 /obj/item/reagent_containers/food/snacks/tuna,
 /turf/open/floor/plasteel/f13/vault_floor/dark/darksolid,
 /area/f13/ruins)
-"alf" = (
-/obj/item/ammo_casing/c10mm,
-/turf/open/indestructible/ground/outside/road{
-	icon_state = "verticalleftborderright0"
-	},
-/area/f13/wasteland)
 "ali" = (
 /obj/effect/spawner/lootdrop/trash,
 /turf/open/indestructible/ground/inside/mountain,
@@ -2451,12 +2444,6 @@
 /obj/structure/tires/two,
 /turf/open/indestructible/ground/outside/road{
 	icon_state = "verticalinnermain2"
-	},
-/area/f13/wasteland)
-"amB" = (
-/obj/item/ammo_casing/c10mm,
-/turf/open/indestructible/ground/outside/road{
-	icon_state = "verticalrightborderleft0"
 	},
 /area/f13/wasteland)
 "amC" = (
@@ -5051,12 +5038,6 @@
 	icon_state = "horizontaltopbordertop2left"
 	},
 /area/f13/wasteland)
-"axq" = (
-/obj/item/ammo_casing/c10mm,
-/turf/open/indestructible/ground/outside/sidewalk{
-	icon_state = "horizontaltopbordertop0"
-	},
-/area/f13/wasteland)
 "axr" = (
 /obj/effect/decal/remains{
 	icon_state = "remains"
@@ -5100,12 +5081,6 @@
 "axx" = (
 /turf/open/indestructible/ground/outside/road{
 	icon_state = "horizontaltopborderbottomright"
-	},
-/area/f13/wasteland)
-"axD" = (
-/obj/item/ammo_casing/c10mm,
-/turf/open/indestructible/ground/outside/road{
-	icon_state = "horizontaltopborderbottom2"
 	},
 /area/f13/wasteland)
 "axE" = (
@@ -5161,12 +5136,6 @@
 /obj/structure/barricade/sandbags,
 /turf/open/indestructible/ground/outside/road{
 	icon_state = "horizontaltopborderbottom2left"
-	},
-/area/f13/wasteland)
-"axP" = (
-/obj/item/ammo_casing/shotgun/buckshot,
-/turf/open/indestructible/ground/outside/road{
-	icon_state = "horizontaltopborderbottom0"
 	},
 /area/f13/wasteland)
 "axR" = (
@@ -5243,12 +5212,6 @@
 	icon_state = "horizontalinnermain2"
 	},
 /area/f13/wasteland)
-"ayd" = (
-/obj/item/ammo_casing/a50MG,
-/turf/open/indestructible/ground/outside/road{
-	icon_state = "horizontalinnermain2"
-	},
-/area/f13/wasteland)
 "aye" = (
 /obj/structure/flora/ausbushes/ppflowers,
 /turf/closed/wall/mineral/brick,
@@ -5261,10 +5224,6 @@
 /turf/open/indestructible/ground/outside/road{
 	icon_state = "horizontalinnermain2"
 	},
-/area/f13/wasteland)
-"ayg" = (
-/obj/item/ammo_casing/c10mm,
-/turf/open/indestructible/ground/outside/gravel,
 /area/f13/wasteland)
 "ayh" = (
 /turf/closed/wall/mineral/brick,
@@ -5340,12 +5299,6 @@
 /obj/structure/bus_door,
 /turf/open/indestructible/ground/outside/dirt{
 	color = "#BBBBBB"
-	},
-/area/f13/wasteland)
-"ayx" = (
-/obj/item/ammo_casing/c10mm,
-/turf/open/indestructible/ground/outside/road{
-	icon_state = "horizontalbottombordertop2"
 	},
 /area/f13/wasteland)
 "ayy" = (
@@ -5431,12 +5384,6 @@
 	color = "#CCCCFF"
 	},
 /area/f13/wasteland/nash)
-"ayP" = (
-/obj/item/ammo_casing/c10mm,
-/turf/open/indestructible/ground/outside/road{
-	icon_state = "verticalleftborderright2bottom"
-	},
-/area/f13/wasteland)
 "ayR" = (
 /obj/structure/car/rubbish2,
 /obj/effect/decal/waste{
@@ -5621,12 +5568,6 @@
 	color = "#BBBBBB"
 	},
 /area/f13/wasteland)
-"azQ" = (
-/obj/item/ammo_casing/a50MG,
-/turf/open/indestructible/ground/outside/road{
-	icon_state = "horizontalinnermain0"
-	},
-/area/f13/wasteland)
 "azR" = (
 /obj/structure/reagent_dispensers/barrel/two,
 /turf/open/indestructible/ground/outside/road{
@@ -5738,12 +5679,6 @@
 /obj/structure/flora/tree/wasteland,
 /turf/open/indestructible/ground/outside/dirt{
 	color = "#BBBBBB"
-	},
-/area/f13/wasteland)
-"aAn" = (
-/obj/item/ammo_casing/a50MG,
-/turf/open/indestructible/ground/outside/sidewalk{
-	icon_state = "verticalleftborderleft0"
 	},
 /area/f13/wasteland)
 "aAp" = (
@@ -6362,13 +6297,6 @@
 /turf/open/floor/f13{
 	icon_state = "whitegreenrustychess"
 	},
-/area/f13/ruins)
-"aCB" = (
-/obj/structure/closet/cabinet,
-/obj/effect/spawner/lootdrop/f13/armor/tier1,
-/obj/item/storage/trash_stack/loot/common,
-/obj/item/storage/trash_stack/loot/common,
-/turf/open/floor/f13/wood,
 /area/f13/ruins)
 "aCD" = (
 /obj/structure/barricade/wooden,
@@ -7087,29 +7015,11 @@
 	icon_state = "outermaincornerouter - W"
 	},
 /area/f13/wasteland)
-"aFv" = (
-/obj/item/ammo_casing/a556,
-/turf/open/indestructible/ground/outside/sidewalk{
-	icon_state = "horizontalbottomborderbottom0"
-	},
-/area/f13/wasteland)
 "aFw" = (
 /obj/structure/simple_door/metal,
 /obj/effect/decal/cleanable/blood/drip,
 /turf/open/floor/f13/wood,
 /area/f13/ruins)
-"aFx" = (
-/obj/item/ammo_casing/c10mm,
-/turf/open/indestructible/ground/outside/sidewalk{
-	icon_state = "horizontalbottomborderbottom0"
-	},
-/area/f13/wasteland)
-"aFy" = (
-/obj/item/ammo_casing/c10mm,
-/turf/open/indestructible/ground/outside/sidewalk{
-	icon_state = "outerbordercorner - N"
-	},
-/area/f13/wasteland)
 "aFz" = (
 /obj/structure/window/fulltile/house{
 	dir = 2;
@@ -7190,7 +7100,6 @@
 	},
 /area/f13/wasteland)
 "aFN" = (
-/obj/item/ammo_casing/c10mm,
 /obj/structure/barricade/sandbags,
 /turf/open/indestructible/ground/outside/sidewalk{
 	icon_state = "horizontaltopbordertop3"
@@ -9376,12 +9285,6 @@
 	icon_state = "horizontaltopborderbottom2right"
 	},
 /area/f13/wasteland)
-"aPt" = (
-/obj/item/ammo_casing/shotgun/buckshot,
-/turf/open/indestructible/ground/outside/dirt{
-	color = "#BBBBBB"
-	},
-/area/f13/wasteland)
 "aPu" = (
 /obj/structure/car/rubbish3,
 /turf/open/indestructible/ground/outside/road{
@@ -9523,10 +9426,6 @@
 /turf/open/indestructible/ground/outside/dirt{
 	color = "#BBBBBB"
 	},
-/area/f13/wasteland)
-"aPU" = (
-/obj/item/ammo_casing/shotgun/buckshot,
-/turf/open/indestructible/ground/outside/gravel,
 /area/f13/wasteland)
 "aPV" = (
 /obj/item/ammo_casing/c9mm,
@@ -9826,7 +9725,6 @@
 	anchored = 1
 	},
 /obj/machinery/light,
-/obj/item/ammo_box/shotgun/bean,
 /obj/item/storage/trash_stack/loot/common,
 /obj/effect/spawner/lootdrop/f13/rare_parts,
 /obj/effect/spawner/lootdrop/f13/rare_parts,
@@ -11022,12 +10920,6 @@
 "aWx" = (
 /obj/structure/tires,
 /obj/effect/decal/cleanable/oil/slippery,
-/turf/open/indestructible/ground/outside/dirt{
-	color = "#BBBBBB"
-	},
-/area/f13/wasteland)
-"aWy" = (
-/obj/item/ammo_casing/c10mm,
 /turf/open/indestructible/ground/outside/dirt{
 	color = "#BBBBBB"
 	},
@@ -12761,12 +12653,6 @@
 /obj/structure/closet{
 	anchored = 1
 	},
-/obj/effect/spawner/lootdrop/f13/weapon/junk,
-/obj/effect/spawner/lootdrop/f13/weapon/junk,
-/obj/effect/spawner/lootdrop/f13/weapon/junk,
-/obj/effect/spawner/lootdrop/f13/weapon/junk,
-/obj/effect/spawner/lootdrop/f13/weapon/junk,
-/obj/effect/spawner/lootdrop/f13/weapon/junk,
 /obj/item/storage/trash_stack/loot/common,
 /obj/effect/spawner/lootdrop/f13/rare_parts,
 /obj/effect/spawner/lootdrop/f13/rare_parts,
@@ -17446,14 +17332,6 @@
 	color = "#BBBBBB"
 	},
 /area/f13/wasteland)
-"cbw" = (
-/obj/structure/table/wood/settler,
-/obj/item/ammo_box/magazine/m556/rifle,
-/obj/item/ammo_box/magazine/m556/rifle,
-/turf/open/indestructible/ground/outside/dirt{
-	color = "#BBBBBB"
-	},
-/area/f13/wasteland)
 "cby" = (
 /obj/machinery/vending/cola/starkist,
 /turf/open/floor/plasteel/f13/vault_floor/misc/bar,
@@ -18389,9 +18267,6 @@
 /area/f13/ruins)
 "cmJ" = (
 /obj/structure/table/wood/bar,
-/obj/item/gun/ballistic/revolver/revolver45,
-/obj/item/ammo_box/c45rev,
-/obj/item/ammo_box/c45rev,
 /obj/item/clothing/head/warden,
 /turf/open/floor/f13{
 	color = "#ffe9de";
@@ -20015,13 +19890,6 @@
 /obj/structure/chair/bench,
 /turf/open/floor/f13/wood,
 /area/f13/building/abandoned)
-"cFW" = (
-/obj/structure/table,
-/obj/effect/spawner/lootdrop/f13/weapon/junk,
-/turf/open/floor/f13{
-	icon_state = "floorrusty"
-	},
-/area/f13/ruins)
 "cFX" = (
 /obj/structure/nest/randomized{
 	randomizer_difficulty = 1;
@@ -21234,7 +21102,6 @@
 /obj/item/clothing/under/rank/prisoner,
 /obj/item/clothing/shoes/sneakers/orange,
 /obj/item/restraints/handcuffs,
-/obj/item/clothing/mask/surgical/sloaff,
 /obj/item/storage/trash_stack/loot/common,
 /obj/item/storage/trash_stack/loot/common,
 /turf/open/floor/f13{
@@ -21570,10 +21437,6 @@
 /area/f13/building/abandoned)
 "dip" = (
 /obj/structure/table/wood/settler,
-/obj/item/gun/ballistic/automatic/pistol/m1911{
-	name = "Muh Three Worldy Whores";
-	color = "#ff00ff"
-	},
 /turf/open/floor/carpet/red,
 /area/f13/bar/heaven)
 "diB" = (
@@ -21751,13 +21614,6 @@
 	color = "#BBBBBB"
 	},
 /area/f13/building/tribal)
-"dlI" = (
-/obj/structure/rack/shelf_metal,
-/obj/item/ammo_box/magazine/m10mm,
-/turf/open/floor/plasteel/f13{
-	icon_state = "yellowrustychess"
-	},
-/area/f13/building/coyote/nash/massfus/groundfloor/east)
 "dlO" = (
 /obj/structure/flora/ausbushes/lavendergrass,
 /turf/open/indestructible/ground/outside/dirt{
@@ -27944,7 +27800,6 @@
 /obj/structure/sign/poster/official/twelve_gauge{
 	pixel_x = -32
 	},
-/obj/effect/spawner/lootdrop/f13/weapon/police,
 /turf/open/floor/f13{
 	icon_state = "floorrusty"
 	},
@@ -29552,10 +29407,6 @@
 	color = "#BBBBBB"
 	},
 /area/f13/wasteland)
-"fXY" = (
-/obj/effect/spawner/lootdrop/f13/common_guns,
-/turf/open/floor/plasteel/f13/vault_floor/red/white,
-/area/f13/building/coyote/nash/mall/groundfloor)
 "fYd" = (
 /obj/structure/flora/grass/wasteland{
 	icon_state = "tall_grass_3"
@@ -34292,7 +34143,6 @@
 /area/f13/wasteland)
 "hHr" = (
 /obj/structure/junk/cabinet,
-/obj/effect/spawner/lootdrop/f13/armor/tier1,
 /turf/open/floor/f13/wood,
 /area/f13/ruins)
 "hHB" = (
@@ -35713,6 +35563,7 @@
 "ieZ" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /obj/structure/flora/ausbushes/ywflowers,
+/obj/structure/flora/celi/rock/mound14,
 /turf/open/indestructible/ground/outside/dirthole,
 /area/f13/wasteland/city/nash/starterroad)
 "ifa" = (
@@ -38456,8 +38307,6 @@
 "jaV" = (
 /obj/structure/rack,
 /obj/item/gun/ballistic/automatic/varmint,
-/obj/item/ammo_box/magazine/m556/rifle/small,
-/obj/item/ammo_box/magazine/m556/rifle/small,
 /turf/open/floor/f13/wood,
 /area/f13/building/coyote/nash/mall/groundfloor)
 "jaY" = (
@@ -43038,7 +42887,6 @@
 	},
 /area/f13/building/coyote/nash/school/groundfloor)
 "kNk" = (
-/obj/item/gun/ballistic/automatic/pistol/beretta,
 /obj/machinery/light/small/broken{
 	dir = 1
 	},
@@ -44523,12 +44371,6 @@
 	color = "#CCCCFF"
 	},
 /area/f13/wasteland)
-"lmn" = (
-/obj/effect/spawner/lootdrop/f13/armor/tier1,
-/turf/open/floor/f13{
-	icon_state = "floorrusty"
-	},
-/area/f13/ruins)
 "lmK" = (
 /obj/structure/table/wood/settler,
 /obj/item/clothing/mask/cigarette/dromedary,
@@ -47212,7 +47054,6 @@
 /area/f13/wasteland)
 "mjn" = (
 /obj/structure/table,
-/obj/effect/spawner/lootdrop/f13/armor/tier1,
 /obj/item/storage/trash_stack/loot/common,
 /turf/open/floor/f13{
 	icon_state = "floorrusty"
@@ -50196,10 +50037,6 @@
 	icon_state = "cross1"
 	},
 /area/f13/wasteland)
-"niB" = (
-/obj/effect/spawner/lootdrop/f13/uncommon_guns,
-/turf/open/floor/plasteel/f13/vault_floor/white,
-/area/f13/building/coyote/nash/mall/groundfloor)
 "niE" = (
 /obj/structure/flora/grass/jungle,
 /obj/effect/turf_decal/weather/dirt{
@@ -50869,9 +50706,7 @@
 	pixel_x = 16
 	},
 /obj/structure/rack/shelf_wood,
-/obj/effect/spawner/lootdrop/f13/common_guns,
 /obj/effect/spawner/lootdrop/f13/common_melee,
-/obj/effect/spawner/lootdrop/f13/common_ammo,
 /obj/item/storage/trash_stack/loot/common,
 /turf/open/floor/plasteel/f13/vault_floor/red/white,
 /area/f13/building/coyote/nash/mall/groundfloor)
@@ -55377,10 +55212,6 @@
 	pixel_x = 2;
 	pixel_y = -6
 	},
-/obj/item/storage/belt/legholster/police{
-	pixel_x = -5;
-	pixel_y = -3
-	},
 /obj/effect/decal/remains/human,
 /turf/open/floor/f13{
 	icon_state = "floorrusty"
@@ -58496,12 +58327,6 @@
 	color = "#BBBBBB"
 	},
 /area/f13/caves)
-"qfR" = (
-/obj/item/ammo_casing/c10mm,
-/turf/open/indestructible/ground/outside/road{
-	icon_state = "horizontaltopborderbottom0"
-	},
-/area/f13/wasteland)
 "qgh" = (
 /obj/structure/flora/big_bush{
 	icon_state = "thick_tree"
@@ -59007,7 +58832,6 @@
 /area/f13/wasteland)
 "qos" = (
 /obj/structure/table,
-/obj/effect/spawner/lootdrop/f13/armor/tier1,
 /obj/machinery/computer/terminal{
 	dir = 1;
 	pixel_y = 6
@@ -59658,12 +59482,6 @@
 /obj/structure/timeddoor/twohours,
 /turf/open/floor/plasteel/f13/vault_floor/misc/vaultrust,
 /area/f13/ruins)
-"qAd" = (
-/obj/item/ammo_casing/shotgun/buckshot,
-/turf/open/indestructible/ground/outside/road{
-	icon_state = "horizontalinnermain2left"
-	},
-/area/f13/building/coyote/nash/massfus/parkinglot)
 "qAe" = (
 /obj/structure/flora/rock/pile/largejungle{
 	icon_state = "bush3";
@@ -61791,14 +61609,10 @@
 /turf/open/floor/plasteel/cult,
 /area/f13/building/tribal/caveofforever)
 "rpi" = (
-/obj/item/gun/ballistic/automatic/pistol/pistol22,
-/obj/item/ammo_box/magazine/m22,
-/obj/item/ammo_box/magazine/m22,
 /obj/structure/closet/crate/footlocker{
 	color = "#5A5A5A";
 	name = "dead-drop footlocker"
 	},
-/obj/item/ammo_box/m22,
 /obj/item/paper{
 	name = "As Requested";
 	info = "M. Payment was recieved in full, enjoy your new toy. If anyone asks where you got it, say it was a gift from your grandma. -K"
@@ -63418,9 +63232,6 @@
 /area/f13/wasteland/coyote/nash/southeastcornercamp)
 "rTD" = (
 /obj/structure/rack/shelf_metal,
-/obj/item/storage/box/tools/ranching,
-/obj/item/storage/box/tools/ranching,
-/obj/item/storage/box/tools/ranching,
 /obj/item/choice_beacon/pet/mountable,
 /obj/item/choice_beacon/pet/mountable,
 /obj/item/choice_beacon/pet/mountable,
@@ -67960,8 +67771,6 @@
 /area/f13/wasteland)
 "tsb" = (
 /obj/structure/closet,
-/obj/item/gun/ballistic/revolver/detective,
-/obj/effect/spawner/lootdrop/f13/armor/tier1,
 /obj/item/storage/trash_stack/loot/common,
 /obj/item/storage/trash_stack/loot/common,
 /turf/open/floor/f13{
@@ -69518,10 +69327,6 @@
 /area/f13/wasteland)
 "tRF" = (
 /obj/structure/rack,
-/obj/item/locked_box/weapon/ammo/tier1,
-/obj/item/locked_box/weapon/ammo/tier2,
-/obj/item/locked_box/weapon/range/tier1,
-/obj/item/locked_box/weapon/range/tier2,
 /turf/open/floor/plasteel/f13/vault_floor/floor/floorsolid,
 /area/f13/building/coyote/nash/mall/groundfloor)
 "tRG" = (
@@ -70682,7 +70487,6 @@
 /obj/item/melee/classic_baton/police,
 /obj/item/clothing/glasses/f13/biker,
 /obj/item/clothing/suit/armor/medium/vest/blueshirt,
-/obj/item/storage/belt/legholster/police,
 /obj/structure/closet{
 	locked = 1
 	},
@@ -70950,7 +70754,6 @@
 "uxs" = (
 /obj/item/clothing/head/helmet/justice,
 /obj/structure/closet/cardboard,
-/obj/effect/spawner/lootdrop/f13/weapon/police,
 /turf/open/floor/f13{
 	icon_state = "floorrusty"
 	},
@@ -72805,12 +72608,6 @@
 /mob/living/simple_animal/cow/brahmin,
 /turf/open/indestructible/ground/inside/dirt,
 /area/f13/building)
-"vdD" = (
-/obj/item/ammo_casing/c10mm,
-/turf/open/indestructible/ground/outside/road{
-	icon_state = "horizontalinnermain0"
-	},
-/area/f13/wasteland)
 "vdF" = (
 /obj/effect/overlay/junk/toilet{
 	dir = 1
@@ -74086,15 +73883,6 @@
 /obj/structure/window/fulltile/house,
 /turf/open/floor/carpet/blue,
 /area/f13/building/hospital/clinic/nash)
-"vAk" = (
-/obj/structure/table,
-/obj/item/ammo_box/shotgun/bean,
-/obj/item/ammo_box/shotgun/bean,
-/obj/item/gun/ballistic/shotgun/hunting,
-/turf/open/floor/f13{
-	icon_state = "floorrusty"
-	},
-/area/f13/ruins)
 "vAr" = (
 /obj/structure/window/fulltile/house,
 /obj/structure/decoration/rag{
@@ -74217,7 +74005,6 @@
 /area/f13/building/abandoned)
 "vDP" = (
 /obj/structure/table,
-/obj/effect/spawner/lootdrop/f13/weapon/junk,
 /obj/item/clothing/glasses/sunglasses,
 /obj/item/storage/trash_stack/loot/common,
 /turf/open/floor/f13{
@@ -78753,7 +78540,6 @@
 "xeL" = (
 /obj/structure/closet/crate/bin/trashbin,
 /obj/effect/spawner/lootdrop/f13/alcoholspawner,
-/obj/item/m2flamethrowertank,
 /turf/open/floor/plasteel/f13/vault_floor/neutral/neutralchess/neutralchess2,
 /area/f13/building/coyote/nash/firestation)
 "xeS" = (
@@ -80864,7 +80650,6 @@
 	dir = 4;
 	pixel_y = -16
 	},
-/obj/item/gun/ballistic/revolver/detective,
 /turf/open/floor/plasteel/f13/vault_floor/floor/floorsolid,
 /area/f13/building/coyote/nash/mall/groundfloor)
 "xSF" = (
@@ -81320,11 +81105,6 @@
 	anchored = 1;
 	pixel_x = 18;
 	pixel_y = 42
-	},
-/obj/item/gun/ballistic/revolver/colt357{
-	anchored = 1;
-	pixel_x = 8;
-	pixel_y = 38
 	},
 /turf/open/indestructible/ground/outside/gravel{
 	color = "#999999"
@@ -83668,7 +83448,7 @@ rjU
 rVd
 rjU
 bzW
-vAk
+bho
 oac
 ycz
 ycz
@@ -92412,7 +92192,7 @@ aRR
 rjU
 dWk
 rjU
-cbw
+jXd
 rjU
 rjU
 rjU
@@ -103488,7 +103268,7 @@ rjU
 rjU
 rjU
 trw
-qfR
+mHp
 nvn
 url
 gdZ
@@ -104002,7 +103782,7 @@ rjU
 fxz
 akL
 aQZ
-axD
+rFj
 ayc
 whY
 hEG
@@ -104260,7 +104040,7 @@ rjU
 awL
 axm
 rFj
-ayd
+tRk
 whY
 eWr
 aYW
@@ -105289,7 +105069,7 @@ rjU
 aQZ
 axG
 url
-ayx
+whY
 hEG
 xYE
 rjU
@@ -105772,7 +105552,7 @@ cRa
 vUM
 biY
 iZS
-alf
+iZS
 qmG
 riq
 amA
@@ -105804,7 +105584,7 @@ meL
 nvn
 aYW
 tRk
-ayP
+biY
 nVL
 meL
 nvn
@@ -106289,7 +106069,7 @@ cNs
 jxw
 cNs
 cNs
-amB
+cNs
 oEx
 cNs
 anE
@@ -106321,7 +106101,7 @@ qRi
 cNs
 cNs
 tQO
-azQ
+nvn
 nvn
 nvn
 cNs
@@ -106836,7 +106616,7 @@ ayR
 kTq
 skm
 skm
-aAn
+skm
 aYW
 sLk
 gMF
@@ -114302,7 +114082,7 @@ rjU
 iUu
 rjU
 rjU
-aFv
+hEG
 eoi
 mHp
 sfn
@@ -114395,7 +114175,7 @@ oBz
 sLE
 vpD
 koC
-qfR
+mHp
 nvn
 nvn
 tRk
@@ -114561,7 +114341,7 @@ iUu
 ruO
 hEG
 eoi
-qfR
+mHp
 nvn
 url
 rjU
@@ -115825,7 +115605,7 @@ iLS
 iLS
 aQZ
 axL
-ayg
+url
 aer
 hEG
 vsg
@@ -116362,7 +116142,7 @@ xfv
 aQZ
 mHp
 aer
-ayx
+whY
 hEG
 jgc
 iUu
@@ -117162,7 +116942,7 @@ vsg
 aQZ
 rFj
 tRk
-aPU
+url
 hEG
 vsg
 hCc
@@ -117365,7 +117145,7 @@ xYE
 blg
 xtC
 nva
-axq
+aQZ
 rFj
 url
 whY
@@ -117900,7 +117680,7 @@ rjU
 rjU
 rjU
 rjU
-aFx
+hEG
 aQZ
 rFj
 tRk
@@ -118157,7 +117937,7 @@ tnZ
 tnZ
 tnZ
 tnZ
-aFy
+sDB
 iKc
 rFj
 tRk
@@ -119473,7 +119253,7 @@ rjU
 rjU
 jPv
 iUu
-aPt
+rjU
 ltI
 xvu
 rjU
@@ -121469,7 +121249,7 @@ xfv
 tsb
 pAf
 fxp
-cFW
+bho
 xfv
 xfv
 xfv
@@ -123010,7 +122790,7 @@ voZ
 pbK
 vbw
 ycz
-lmn
+ycz
 xfv
 gwE
 ycz
@@ -126886,7 +126666,7 @@ aAC
 aAW
 kJA
 xOe
-aCB
+des
 aRR
 vGC
 aCD
@@ -129163,7 +128943,7 @@ uzS
 aAq
 wNV
 xwq
-dlI
+qxI
 xwq
 nSC
 aAq
@@ -130473,7 +130253,7 @@ rjU
 iUu
 rjU
 axr
-axP
+mHp
 aYW
 whY
 ksk
@@ -133532,7 +133312,7 @@ qen
 aUQ
 oKR
 pYa
-qAd
+srH
 tvz
 hsJ
 odj
@@ -133836,7 +133616,7 @@ ieE
 pyJ
 oMB
 fBd
-niB
+oMB
 lPb
 jAX
 eyS
@@ -134347,7 +134127,7 @@ vvk
 vvk
 noo
 ieE
-fXY
+bRg
 oMB
 oMB
 aOI
@@ -142516,7 +142296,7 @@ nvn
 nvn
 nvn
 nvn
-vdD
+nvn
 row
 nvn
 nvn
@@ -143290,7 +143070,7 @@ rjU
 rjU
 gsL
 rjU
-aWy
+rjU
 rjU
 rjU
 gsL

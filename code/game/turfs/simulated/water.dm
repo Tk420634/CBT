@@ -26,6 +26,9 @@
 /turf/open/water/Initialize()
 	. = ..()
 	update_icon()
+	new /obj/effect/overlay/water(src)
+	new /obj/effect/overlay/water/top(src)
+	
 
 /turf/open/water/examine(mob/user)
 	. = ..()
