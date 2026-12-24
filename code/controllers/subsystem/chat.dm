@@ -468,7 +468,7 @@ SUBSYSTEM_DEF(chat)
 						PPentry["Host"] = default_pfps[FEMALE]["Host"]
 						PPentry["URL"] = default_pfps[FEMALE]["URL"]
 	P.ProfilePics = newlist.Copy()
-	P.save_character()
+	// P.save_character()
 
 /// makes sure that the user has a properly filled out set of preferences lists for their hornychat
 /datum/controller/subsystem/chat/proc/SanitizeUserPreferences(someone)
@@ -520,7 +520,7 @@ SUBSYSTEM_DEF(chat)
 		if(mode == MODE_PROFILE_PIC)
 			HP[mode]["Suppress"] = TRUE
 	P.mommychat_settings = HP
-	P.save_character()
+	// P.save_character()
 
 /datum/controller/subsystem/chat/proc/HornyPreferences(someone)
 	if(!someone)
