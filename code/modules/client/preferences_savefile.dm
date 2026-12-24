@@ -1392,7 +1392,8 @@ SAVEFILE UPDATING/VERSIONING - 'Simplified', or rather, more coder-friendly ~Car
 		//if(istype(parent))
 			//to_chat(parent, span_warning("You're attempting to save your character a little too fast. Wait half a second, then try again."))
 		return 0
-	SSquirks.CheckAndVerifyPrefQuirks(src, FALSE)
+	if(LAZYLEN(SSquirks.quirks))
+		SSquirks.CheckAndVerifyPrefQuirks(src, FALSE)
 	savecharcooldown = world.time + PREF_SAVELOAD_COOLDOWN
 	var/savefile/S = new /savefile(path)
 	if(!S)
