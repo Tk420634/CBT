@@ -69,7 +69,7 @@
 	/// If do_transparency == TRUE, this is the target alpha that the plant will have.
 	var/transparency_alpha = 150
 	/// X and Y will be randomized to spread flora around and reduce the amount of plants that are perfectly centered on their tiles. Only works if the plant's x and y are 0.
-	var/randomize_xy = TRUE
+	var/randomize_xy = FALSE
 
 /obj/structure/flora/Initialize()
 	. = ..()
@@ -588,12 +588,14 @@
 //Flora from Chompers.
 
 //Trees
-/obj/structure/flora/tree/chomp/palmtreeb
+/obj/structure/flora/tree/chomp/
 	name = "palm tree"
 	desc = "woody"
 	icon = 'modular_coyote/icons/objects/desert_planet_160x160.dmi'
 	icon_state = "palmtreeb"
 	anchored = TRUE
+	plane = -3
+	layer = 5
 
 /obj/structure/flora/tree/chomp/palmtreeb1
 	name = "palm tree"
@@ -692,6 +694,9 @@
 	icon = 'modular_coyote/icons/objects/desert_planet_160x160.dmi'
 	icon_state = "large_boulder"
 	anchored = TRUE
+	plane = -3
+	layer = 5
+
 
 /obj/structure/flora/chomp/tall_boulder
 	name = "large rock"
@@ -699,6 +704,8 @@
 	icon = 'modular_coyote/icons/objects/desert_planet_160x160.dmi'
 	icon_state = "tall_boulder"
 	anchored = TRUE
+	plane = -3
+	layer = 5
 
 /obj/structure/flora/chomp/boulder
 	name = "large rock"
@@ -706,6 +713,8 @@
 	icon = 'modular_coyote/icons/objects/desert_planet_160x160.dmi'
 	icon_state = "boulder"
 	anchored = TRUE
+	plane = -3
+	layer = 5
 
 /obj/structure/flora/tree/chomp/lcactus
 	name = "cactus"
@@ -1046,7 +1055,6 @@
 	icon = 'modular_coyote/icons/objects/desert_props_64x64.dmi'
 	icon_state = "lrock"
 	anchored = TRUE
-	opacity = 1
 	density = 1
 	resistance_flags = INDESTRUCTIBLE
 
@@ -1055,7 +1063,6 @@
 	icon = 'modular_coyote/icons/objects/desert_props_64x64.dmi'
 	icon_state = "lrock1"
 	anchored = TRUE
-	opacity = 1
 	density = 1
 	resistance_flags = INDESTRUCTIBLE
 
@@ -1064,7 +1071,6 @@
 	icon = 'modular_coyote/icons/objects/desert_props_64x64.dmi'
 	icon_state = "lrock2"
 	anchored = TRUE
-	opacity = 1
 	density = 1
 	resistance_flags = INDESTRUCTIBLE
 
@@ -1073,7 +1079,14 @@
 	icon = 'modular_coyote/icons/objects/desert_props_64x64.dmi'
 	icon_state = "lrock3"
 	anchored = TRUE
-	opacity = 1
+	density = 1
+	resistance_flags = INDESTRUCTIBLE
+
+/obj/structure/flora/chomp/bones/lrock3r
+	name = "rock3 reversed"
+	icon = 'modular_coyote/icons/objects/desert_props_64x64.dmi'
+	icon_state = "lrock3r"
+	anchored = TRUE
 	density = 1
 	resistance_flags = INDESTRUCTIBLE
 
@@ -1083,6 +1096,14 @@
 	icon_state = "lrock4"
 	anchored = TRUE
 	resistance_flags = INDESTRUCTIBLE
+
+/obj/structure/flora/chomp/bones/blocker_rock
+	name = "rock"
+	icon = 'modular_coyote/icons/objects/desert_props_64x64.dmi'
+	icon_state = "blocker_rock"
+	anchored = TRUE
+	resistance_flags = INDESTRUCTIBLE
+	
 
 /obj/structure/flora/wild_plant/thistle
 	name = "thistle"
@@ -1268,3 +1289,346 @@
 	icon = 'modular_coyote/icons/objects/moretrees_vr.dmi'
 	icon_state = "bigtree4"
 	anchored = TRUE
+
+//celianna snowrocks
+
+/obj/structure/flora/celi/rock
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB1.dmi'
+	icon_state = "ColdRockMound1"
+	anchored = TRUE
+	density = 0
+	resistance_flags = INDESTRUCTIBLE
+
+/obj/structure/flora/celi/rock/mound2
+	icon_state = "ColdRockMound2"
+
+/obj/structure/flora/celi/rock/mound3
+	icon_state = "ColdRockMound3"
+
+/obj/structure/flora/celi/rock/mound4
+	icon_state = "ColdRockMound4"
+
+/obj/structure/flora/celi/rock/mound5
+	icon_state = "ColdRockMound5"
+
+/obj/structure/flora/celi/rock/mound6
+	icon_state = "ColdRockMound6"
+
+/obj/structure/flora/celi/rock/mound7
+	icon_state = "ColdRockMound7"
+
+/obj/structure/flora/celi/rock/mound8
+	icon_state = "ColdRockMound8"
+
+/obj/structure/flora/celi/rock/mound9
+	icon_state = "ColdRockMound9"
+	
+/obj/structure/flora/celi/rock/mound10
+	icon_state = "ColdRockMound10"
+
+/obj/structure/flora/celi/rock/mound11
+	icon_state = "ColdRockMound11"
+
+/obj/structure/flora/celi/rock/mound12
+	icon_state = "ColdRockMound12"
+
+/obj/structure/flora/celi/rock/mound13
+	icon_state = "ColdRockMound13"
+
+/obj/structure/flora/celi/rock/mound14
+	icon_state = "ColdRockMound14"
+
+/obj/structure/flora/celi/rock/mound15
+	icon_state = "ColdRockMound15"
+
+/obj/celi/rock/moundcorner
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB1.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "SnowRockMound1"
+
+/obj/celi/rock/moundupper
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB1.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "SnowRockMound2"
+
+/obj/celi/rock/moundcorner3
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB1.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "SnowRockMound3"
+
+/obj/celi/rock/rockmoundcorner1
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RoundRockMound1"
+
+/obj/celi/rock/rockmoundcorner2
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RoundRockMound2"
+
+
+/obj/celi/rock/rockmoundcorner3
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RoundRockMound3"
+
+
+/obj/celi/rock/rockmound4
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RoundRockMound4"
+
+/obj/celi/rock/rockmound5
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RoundRockMound5"
+
+/obj/celi/rock/rockmound6
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RoundRockMound6"
+
+/obj/celi/rock/rockmound7
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RoundRockMound7"
+
+/obj/celi/rock/rockmound8
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RoundRockMound8"
+
+/obj/celi/rock/rockmound9
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RoundRockMound9"
+
+/obj/celi/rock/rockmound10
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RoundRockMound10"
+
+/obj/celi/rock/rockmound11
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RoundRockMound11"
+
+/obj/celi/rock/rockmound12
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RoundRockMound12"
+
+/obj/celi/rock/rockmound13
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RoundRockMound13"
+
+/obj/celi/rock/rockmound14
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RoundRockMound14"
+
+/obj/celi/rock/rockmound15
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RoundRockMound15"
+
+/obj/celi/rock/grassmound1
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_GrassRoundMound1"
+
+/obj/celi/rock/grassmound2
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_GrassRoundMound2"
+
+/obj/celi/rock/grassmound3
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_GrassRoundMound3"
+
+/obj/celi/rock/grassmound4
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_GrassRoundMound4"
+
+/obj/celi/rock/grassmound5
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_GrassRoundMound5"
+
+/obj/celi/rock/grassmound6
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_GrassRoundMound6"
+
+/obj/celi/rock/grassmound7
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_GrassRoundMound7"
+
+/obj/celi/rock/grassmound8
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_GrassRoundMound8"
+
+/obj/celi/rock/grassmound9
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_GrassRoundMound9"
+
+/obj/celi/rock/hollowmound1
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_HollowRoundMound1"
+
+/obj/celi/rock/hollowmound2
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_HollowRoundMound2"
+
+/obj/celi/rock/hollowmound3
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_HollowRoundMound3"
+
+/obj/celi/rock/hollowmound4
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_HollowRoundMound4"
+
+/obj/celi/rock/hollowmound5
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_HollowRoundMound5"
+
+/obj/celi/rock/hollowmound6
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_HollowRoundMound6"
+
+/obj/celi/rock/hollowmound7
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_HollowRoundMound7"
+
+/obj/celi/rock/hollowmound8
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_HollowRoundMound8"
+
+/obj/celi/rock/hollowmound9
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_HollowRoundMound9"
+
+/obj/celi/rock/rockybridge1
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RockyBridge1"
+
+/obj/celi/rock/rockybridge2
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RockyBridge2"
+
+/obj/celi/rock/rockybridge3
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RockyBridge3"
+
+/obj/celi/rock/rockybridge4
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RockyBridge4"
+
+/obj/celi/rock/rockybridge5
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RockyBridge5"
+
+/obj/celi/rock/rockybridge6
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_RockyBridge6"
+
+/obj/celi/rock/grassybridge1
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_GrassyBridge1"
+
+/obj/celi/rock/grassybridge2
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_GrassyBridge2"
+
+/obj/celi/rock/grassybridge3
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_GrassyBridge3"
+
+/obj/celi/rock/grassybridge4
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_GrassyBridge4"
+
+/obj/celi/rock/grassybridge5
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_GrassyBridge5"
+
+/obj/celi/rock/grassybridge6
+	name = "rock"
+	icon = 'modular_coyote/icons/turfs/celianna_TileB2.dmi'
+	resistance_flags = INDESTRUCTIBLE
+	icon_state = "Large_GrassyBridge6"
+	

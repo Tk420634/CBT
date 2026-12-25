@@ -1,24 +1,778 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"acI" = (
+/obj/structure/flora/celi/rock/mound11,
+/obj/structure/spacevine,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"adM" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 4
+	},
+/turf/open/water,
+/area/f13/wasteland)
+"aeH" = (
+/obj/structure/flora/celi/rock/mound12,
+/turf/open/space,
+/area/f13/wasteland)
+"afM" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 4
+	},
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 8
+	},
+/turf/open/water,
+/area/f13/wasteland)
+"ahy" = (
+/obj/structure/flora/celi/rock/mound14,
+/obj/structure/spacevine,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland/bighorn)
+"alz" = (
+/obj/structure/flora/tree_timber,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"bcN" = (
+/obj/structure/flora/celi/rock/mound8,
+/turf/open/space,
+/area/f13/wasteland)
+"bjx" = (
+/obj/celi/rock/moundcorner3,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland/bighorn)
+"bjF" = (
+/turf/open/indestructible/ground/outside/graveldirt,
+/area/f13/wasteland)
+"bpw" = (
+/turf/open/indestructible/ground/outside/snow/celianna/m7,
+/area/f13/wasteland/bighorn)
+"btY" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 4
+	},
+/mob/living/simple_animal/pet/wolf/direwolf{
+	dir = 4
+	},
+/turf/open/indestructible/ground/outside/graveldirt,
+/area/f13/wasteland)
+"byU" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 5
+	},
+/turf/open/indestructible/ground/outside/graveldirt,
+/area/f13/wasteland)
+"bKN" = (
+/turf/open/indestructible/ground/outside/celianna/nailedtiletan,
+/area/f13/wasteland)
+"bRi" = (
+/obj/structure/stairs/celianna/stone2,
+/turf/open/space,
+/area/f13/wasteland)
+"bTl" = (
+/obj/celi/rock/grassmound3,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"bWG" = (
+/obj/structure/flora/celi/rock/mound15,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"bXX" = (
+/obj/structure/stairs/celianna/grass4,
+/turf/open/space,
+/area/f13/wasteland)
+"cgN" = (
+/obj/item/ammo_casing/caseless/arrow/bone,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"cmx" = (
+/obj/structure/flora/celi/rock/mound5,
+/turf/open/space,
+/area/f13/wasteland)
+"cxe" = (
+/obj/celi/rock/grassmound9,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"cyy" = (
+/obj/structure/flora/chomp/large_boulder{
+	icon_state = "boulder"
+	},
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"czD" = (
+/turf/open/indestructible/ground/outside/celianna/greystone,
+/area/f13/wasteland)
+"czY" = (
+/obj/celi/rock/grassmound6,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"cLc" = (
+/obj/effect/landmark/start/f13/sheriff,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"cWH" = (
+/obj/structure/flora/celi/rock/mound9,
+/turf/open/space,
+/area/f13/wasteland)
+"cYw" = (
+/turf/open/indestructible/ground/outside/celianna/redwoodtile,
+/area/f13/wasteland)
+"dsO" = (
+/obj/directional_blocker/east,
+/turf/open/indestructible/ground/outside/snow/celianna/m9,
+/area/f13/wasteland)
+"dub" = (
+/turf/open/indestructible/ground/outside/celianna/largewoodpanel2,
+/area/f13/wasteland)
+"dAz" = (
+/obj/celi/rock/rockmound13,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"dOv" = (
+/turf/open/indestructible/ground/outside/celianna/glassystone,
+/area/f13/wasteland)
+"dRV" = (
+/obj/structure/flora/brushwood,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland/bighorn)
+"dTk" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 10
+	},
+/obj/directional_blocker/north,
+/obj/directional_blocker/east,
+/obj/celi/rock/moundcorner3,
+/turf/open/indestructible/ground/outside/graveldirt,
+/area/f13/wasteland)
+"dVb" = (
+/turf/open/indestructible/ground/outside/celianna/darkruintile,
+/area/f13/wasteland)
+"dWO" = (
+/obj/structure/flora/celi/rock/mound13,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland/bighorn)
+"dXM" = (
+/obj/celi/rock/grassmound1,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"efm" = (
+/obj/celi/rock/hollowmound6,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"eFy" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 8
+	},
+/turf/open/water,
+/area/f13/wasteland)
+"eRZ" = (
+/turf/open/indestructible/ground/outside/celianna,
+/area/f13/wasteland)
+"fad" = (
+/obj/structure/flora/celi/rock/mound10,
+/turf/open/space,
+/area/f13/wasteland)
+"fcz" = (
+/turf/open/indestructible/ground/outside/snow/celianna/m8,
+/area/f13/wasteland)
+"fos" = (
+/turf/open/indestructible/ground/outside/snow/celianna/m9,
+/area/f13/wasteland/bighorn)
+"fqe" = (
+/obj/structure/flora/grass/green,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"fti" = (
+/turf/open/indestructible/ground/outside/celianna/darkandredtile{
+	icon_state = "DarkandRed_Tile"
+	},
+/area/f13/wasteland)
+"fGl" = (
+/obj/celi/rock/rockmoundcorner3,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"fKE" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 8
+	},
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 4
+	},
+/turf/open/indestructible/ground/outside/graveldirt,
+/area/f13/wasteland)
+"fPL" = (
+/turf/open/indestructible/ground/outside/snow/celianna/m4,
+/area/f13/wasteland)
+"fQB" = (
+/turf/open/indestructible/ground/outside/celianna/tanstone2,
+/area/f13/wasteland)
+"fUP" = (
+/turf/open/indestructible/ground/outside/celianna/stonetile,
+/area/f13/wasteland)
+"fVF" = (
+/obj/celi/rock/moundcorner3,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"fWX" = (
+/obj/celi/rock/hollowmound7,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"gcg" = (
+/obj/celi/rock/rockmoundcorner1,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"geO" = (
+/obj/effect/landmark/start/f13/sheriff,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"ghP" = (
+/obj/celi/rock/moundupper,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland/bighorn)
+"giw" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 1
+	},
+/turf/open/water,
+/area/f13/wasteland)
+"gxy" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 5
+	},
+/turf/open/water,
+/area/f13/wasteland)
+"gGN" = (
+/obj/celi/rock/moundupper,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"gPu" = (
+/obj/celi/rock/moundcorner3,
+/obj/structure/flora/tree/dead{
+	pixel_y = 0;
+	pixel_x = -26
+	},
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland/bighorn)
+"gVw" = (
+/turf/open/indestructible/ground/outside/celianna/darkstone,
+/area/f13/wasteland)
+"gVG" = (
+/obj/structure/flora/celi/rock/mound10,
+/turf/open/space,
+/area/f13/wasteland/bighorn)
+"hez" = (
+/obj/celi/rock/grassmound7,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"hik" = (
+/obj/structure/stairs/celianna/stone4,
+/turf/open/space,
+/area/f13/wasteland)
+"hut" = (
+/obj/structure/bonfire/prelit,
+/obj/item/melee/onehanded/club/fryingpan/pot,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"hzA" = (
+/obj/structure/flora/ausbushes/ppflowers,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"iEQ" = (
+/turf/open/indestructible/ground/outside/celianna/blackstone,
+/area/f13/wasteland)
+"iFq" = (
+/turf/open/indestructible/ground/outside/celianna/tanstone,
+/area/f13/wasteland)
+"iId" = (
+/obj/celi/rock/hollowmound2,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"iJO" = (
+/obj/celi/rock/rockmoundcorner2,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"iMH" = (
+/turf/open/indestructible/ground/outside/snow/celianna/m6,
+/area/f13/wasteland)
+"iOc" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 4
+	},
+/turf/open/indestructible/ground/outside/graveldirt,
+/area/f13/wasteland)
+"iQK" = (
+/turf/open/indestructible/ground/outside/celianna/largetanwood2,
+/area/f13/wasteland)
+"iYZ" = (
+/obj/celi/rock/rockmound5,
+/obj/effect/landmark/start/f13/sheriff,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"jns" = (
+/obj/structure/flora/celi/rock/mound14,
+/obj/structure/spacevine,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"jsT" = (
+/obj/structure/flora/chomp/boulder,
+/turf/open/indestructible/ground/outside/snow/celianna/m7,
+/area/f13/wasteland/bighorn)
+"jzw" = (
+/obj/celi/rock/rockmound4,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"jTY" = (
+/turf/open/indestructible/ground/outside/celianna/tantile,
+/area/f13/wasteland)
 "jXF" = (
 /turf/open/indestructible,
 /area/f13/tcoms)
+"jYe" = (
+/obj/structure/flora/celi/rock/mound5,
+/obj/effect/landmark/start/f13/sheriff,
+/turf/open/space,
+/area/f13/wasteland)
+"kmV" = (
+/obj/celi/rock/rockmound8,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
 "kwC" = (
 /obj/effect/landmark/observer_start,
-/turf/open/indestructible/ground/outside/desert,
+/turf/open/space,
+/area/f13/wasteland)
+"kwZ" = (
+/obj/structure/flora/grass/both,
+/turf/open/indestructible/ground/outside/snow/celianna/m8,
+/area/f13/wasteland/bighorn)
+"kzN" = (
+/turf/open/indestructible/ground/outside/celianna/brightwoodpanel,
+/area/f13/wasteland)
+"kVE" = (
+/obj/celi/rock/rockmound14,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"lgN" = (
+/obj/structure/flora/celi/rock/mound12,
+/turf/open/space,
+/area/f13/wasteland/bighorn)
+"ljG" = (
+/turf/open/indestructible/ground/outside/celianna/largetanwood1,
+/area/f13/wasteland)
+"lvl" = (
+/obj/structure/flora/bush,
+/obj/item/path_blocker,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"lJz" = (
+/obj/structure/flora/ausbushes/brflowers,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"lKp" = (
+/obj/structure/flora/celi/rock/mound2,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"lNN" = (
+/obj/structure/flora/grass/brown,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"lQM" = (
+/obj/structure/flora/celi/rock/mound14,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland/bighorn)
+"lVO" = (
+/turf/open/indestructible/ground/outside/celianna/grass,
+/area/f13/wasteland)
+"mjH" = (
+/obj/structure/flora/celi/rock/mound14,
+/obj/item/path_blocker,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"mxP" = (
+/turf/open/indestructible/ground/outside/celianna/whitestonebricks,
+/area/f13/wasteland)
+"mQF" = (
+/obj/structure/flora/celi/rock/mound11,
+/turf/open/space,
+/area/f13/wasteland)
+"mUU" = (
+/turf/open/indestructible/ground/outside/snow/celianna/m8,
+/area/f13/wasteland/bighorn)
+"nmw" = (
+/obj/structure/flora/celi/rock/mound11,
+/obj/structure/spacevine,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland/bighorn)
+"nop" = (
+/turf/open/indestructible/ground/outside/snow/celianna/m9,
+/area/f13/wasteland)
+"nuv" = (
+/turf/open/indestructible/ground/outside/celianna/lavastone,
+/area/f13/wasteland)
+"nBx" = (
+/obj/structure/stairs/celianna/stone,
+/turf/open/space,
+/area/f13/wasteland)
+"nDJ" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 10
+	},
+/turf/open/indestructible/ground/outside/graveldirt,
+/area/f13/wasteland)
+"nHt" = (
+/obj/item/path_blocker,
+/turf/open/water,
+/area/f13/wasteland)
+"nKm" = (
+/turf/open/indestructible/ground/outside/snow/celianna/m7,
+/area/f13/wasteland)
+"nPt" = (
+/obj/structure/flora/tree/dead{
+	pixel_y = 9
+	},
+/turf/open/indestructible/ground/outside/snow/celianna/m8,
+/area/f13/wasteland/bighorn)
+"oeW" = (
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"okm" = (
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"olZ" = (
+/obj/celi/rock/hollowmound8,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"orK" = (
+/turf/open/indestructible/ground/outside/celianna/sand,
+/area/f13/wasteland)
+"oCe" = (
+/obj/celi/rock/hollowmound1,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"oIC" = (
+/turf/open/water,
+/area/f13/wasteland)
+"oJc" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 8
+	},
+/turf/open/indestructible/ground/outside/graveldirt,
+/area/f13/wasteland)
+"oRH" = (
+/obj/celi/rock/grassmound4,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"oSC" = (
+/turf/open/indestructible/ground/outside/celianna/whitetile,
+/area/f13/wasteland)
+"oVN" = (
+/turf/open/indestructible/ground/outside/celianna/sandstone,
+/area/f13/wasteland)
+"oYh" = (
+/obj/structure/flora/celi/rock/mound14,
+/obj/structure/flora/celi/rock/mound11,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"phD" = (
+/obj/structure/flora/brushwood,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"psm" = (
+/obj/structure/flora/bush,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"pJb" = (
+/obj/effect/landmark/start/f13/seniorknight,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"pRV" = (
+/obj/celi/rock/hollowmound9,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"qaD" = (
+/obj/structure/flora/celi/rock/mound3,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"qfY" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 9
+	},
+/turf/open/indestructible/ground/outside/graveldirt,
+/area/f13/wasteland)
+"qiR" = (
+/obj/celi/rock/rockmound6,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"qkj" = (
+/obj/celi/rock/moundcorner,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland/bighorn)
+"qyI" = (
+/obj/celi/rock/rockmound11,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"qzS" = (
+/turf/open/indestructible/ground/outside/celianna/redwoodpanel,
+/area/f13/wasteland)
+"qDG" = (
+/obj/effect/landmark/start/f13/sheriff,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland/bighorn)
+"qQE" = (
+/obj/celi/rock/grassmound2,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"qWF" = (
+/obj/structure/flora/celi/rock/mound15,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland/bighorn)
+"rbr" = (
+/turf/open/indestructible/ground/outside/celianna/redcarpet,
+/area/f13/wasteland)
+"rbU" = (
+/turf/open/indestructible/ground/outside/celianna/lavarock,
+/area/f13/wasteland)
+"rlj" = (
+/obj/structure/flora/ausbushes/ppflowers,
+/turf/open/indestructible/ground/outside/snow/celianna/m8,
+/area/f13/wasteland)
+"rpr" = (
+/obj/item/stack/sheet/bone,
+/obj/celi/rock/moundupper,
+/obj/directional_blocker/north,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"rzF" = (
+/turf/open/indestructible/ground/outside/celianna/darkwoodpanel,
+/area/f13/wasteland)
+"sbQ" = (
+/obj/effect/turf_decal/weather/snow/corner,
+/turf/open/indestructible/ground/outside/graveldirt,
+/area/f13/wasteland)
+"sdL" = (
+/obj/structure/flora/grass/green,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland/bighorn)
+"sgX" = (
+/obj/item/path_blocker,
+/turf/open/indestructible/ground/outside/snow/celianna,
 /area/f13/wasteland)
 "slP" = (
 /turf/closed/wall/rust,
 /area/f13/tcoms)
+"suJ" = (
+/turf/open/indestructible/ground/outside/celianna/corncarpet,
+/area/f13/wasteland)
 "sBu" = (
 /obj/machinery/telecomms/relay/preset/telecomms,
 /turf/open/indestructible,
 /area/f13/tcoms)
+"sQV" = (
+/turf/open/indestructible/ground/outside/celianna/grungytile,
+/area/f13/wasteland)
+"sVI" = (
+/obj/structure/flora/celi/rock,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"sWU" = (
+/obj/structure/stairs/celianna/stone3,
+/turf/open/space,
+/area/f13/wasteland)
+"sYu" = (
+/obj/celi/rock/rockmound7,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"tgi" = (
+/obj/celi/rock/moundcorner,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"tgE" = (
+/turf/open/indestructible/ground/outside/celianna/woodboards,
+/area/f13/wasteland)
+"tir" = (
+/obj/structure/stairs/celianna/grass2,
+/turf/open/space,
+/area/f13/wasteland)
+"trF" = (
+/turf/open/indestructible/ground/outside/celianna/blackpolishtile,
+/area/f13/wasteland)
+"tux" = (
+/obj/structure/flora/tree/dead{
+	pixel_y = 12;
+	pixel_x = -6
+	},
+/turf/open/indestructible/ground/outside/snow/celianna/m7,
+/area/f13/wasteland/bighorn)
+"twc" = (
+/obj/structure/stairs/celianna/grass3,
+/turf/open/space,
+/area/f13/wasteland)
+"tBX" = (
+/obj/structure/stairs/celianna/grass,
+/turf/open/space,
+/area/f13/wasteland)
+"tDO" = (
+/obj/structure/flora/celi/rock/mound15,
+/obj/directional_blocker/north,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"tZr" = (
+/obj/celi/rock/rockmound15,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"uex" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 1
+	},
+/turf/open/indestructible/ground/outside/graveldirt,
+/area/f13/wasteland)
+"uji" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 6
+	},
+/turf/open/indestructible/ground/outside/graveldirt,
+/area/f13/wasteland)
 "urV" = (
-/turf/open/indestructible/ground/outside/desert,
+/turf/open/space,
+/area/f13/wasteland)
+"uvG" = (
+/obj/structure/flora/celi/rock/mound14,
+/obj/directional_blocker/north,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"uCq" = (
+/obj/effect/turf_decal/weather/snow/corner,
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 1
+	},
+/turf/open/indestructible/ground/outside/graveldirt,
+/area/f13/wasteland)
+"uFv" = (
+/obj/celi/rock/moundupper,
+/obj/structure/flora/tree/dead{
+	pixel_y = 0;
+	pixel_x = -26
+	},
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland/bighorn)
+"vlp" = (
+/obj/celi/rock/hollowmound3,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"vyv" = (
+/obj/celi/rock/grassmound5,
+/obj/effect/landmark/start/f13/sheriff,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"vFO" = (
+/obj/celi/rock/grassmound8,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"vIv" = (
+/obj/structure/flora/chomp/bones/lrock1{
+	pixel_x = -2;
+	pixel_y = -5
+	},
+/obj/item/path_blocker,
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 9
+	},
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"vRE" = (
+/obj/structure/flora/tree/pine,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"vYv" = (
+/obj/celi/rock/hollowmound4,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"wac" = (
+/turf/open/indestructible/ground/outside/celianna/ruintile,
+/area/f13/wasteland)
+"wgm" = (
+/obj/structure/flora/tree/dead,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"wiH" = (
+/obj/celi/rock/rockmound12,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"wwY" = (
+/obj/structure/flora/grass/both,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"wVk" = (
+/turf/open/indestructible/ground/outside/celianna/largewoodpanel,
+/area/f13/wasteland)
+"xcK" = (
+/turf/open/indestructible/ground/outside/celianna/oldtile,
+/area/f13/wasteland)
+"xdx" = (
+/obj/effect/turf_decal/weather/snow/corner{
+	dir = 8
+	},
+/obj/item/path_blocker,
+/turf/open/water,
+/area/f13/wasteland)
+"xfI" = (
+/obj/celi/rock/rockmound9,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"xmJ" = (
+/obj/item/roller/bedroll,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"xoy" = (
+/turf/open/indestructible/ground/outside/celianna/nailedtile,
 /area/f13/wasteland)
 "xvo" = (
 /obj/effect/landmark/latejoin,
-/turf/open/indestructible/ground/outside/desert,
+/turf/open/space,
+/area/f13/wasteland)
+"xzC" = (
+/obj/structure/flora/celi/rock/mound7,
+/turf/open/space,
+/area/f13/wasteland)
+"xAP" = (
+/obj/structure/flora/celi/rock/mound14,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"xCL" = (
+/obj/structure/flora/celi/rock/mound11,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland/bighorn)
+"xPv" = (
+/obj/structure/flora/celi/rock/mound13,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"xQL" = (
+/obj/celi/rock/rockmound10,
+/turf/open/indestructible/ground/outside/dirt/biggrassdirt2,
+/area/f13/wasteland)
+"xWM" = (
+/obj/item/path_blocker,
+/obj/structure/flora/chomp/large_boulder{
+	icon_state = "boulder"
+	},
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"yau" = (
+/obj/structure/flora/grass/green,
+/turf/open/indestructible/ground/outside/snow/celianna/m8,
+/area/f13/wasteland/bighorn)
+"ybu" = (
+/obj/structure/bed/roller/bedroll,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"yii" = (
+/obj/directional_blocker/north,
+/obj/directional_blocker/west,
+/obj/celi/rock/moundcorner,
+/turf/open/indestructible/ground/outside/snow/celianna,
+/area/f13/wasteland)
+"ylH" = (
+/obj/directional_blocker/east,
+/obj/directional_blocker/south,
+/turf/open/indestructible/ground/outside/snow/celianna/m9,
 /area/f13/wasteland)
 
 (1,1,1) = {"
@@ -2320,23 +3074,23 @@ urV
 urV
 urV
 urV
+tgi
+fPL
+nKm
+fad
+xPv
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+hzA
+fcz
+mjH
+oeW
+rlj
+uvG
+oeW
+uCq
+oeW
+oeW
+psm
 urV
 urV
 urV
@@ -2777,23 +3531,23 @@ urV
 urV
 urV
 urV
+gGN
+geO
+fcz
+mQF
+xAP
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+hzA
+ylH
+bWG
+oeW
+fcz
+uvG
+oeW
+uCq
+oeW
+wgm
+lJz
 urV
 urV
 urV
@@ -3234,23 +3988,23 @@ urV
 urV
 urV
 urV
+fVF
+iMH
+nop
+aeH
+bWG
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+oeW
+oeW
+yii
+fcz
+uvG
+lNN
+uCq
+wwY
+alz
+oeW
 urV
 urV
 urV
@@ -3691,23 +4445,23 @@ urV
 urV
 urV
 urV
+oeW
+oeW
+oeW
+oeW
+oeW
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+fKE
+fKE
+nDJ
+rpr
+rlj
+uvG
+oeW
+uCq
+ybu
+hut
+xmJ
 urV
 urV
 urV
@@ -4148,23 +4902,23 @@ urV
 urV
 urV
 urV
+sVI
+cmx
+xzC
+fad
+xPv
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+wgm
+byU
+dTk
+dsO
+tDO
+qfY
+sbQ
+oeW
+alz
+oeW
 urV
 urV
 urV
@@ -4605,23 +5359,23 @@ urV
 urV
 urV
 urV
+lKp
+jYe
+bcN
+mQF
+xAP
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+sgX
+xWM
+oeW
+uex
+oJc
+oJc
+bjF
+uji
+oeW
+oeW
+vRE
 urV
 urV
 urV
@@ -5062,23 +5816,23 @@ urV
 urV
 urV
 urV
+qaD
+cmx
+cWH
+aeH
+bWG
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+lvl
+sgX
+oeW
+byU
+btY
+iOc
+uji
+oeW
+vIv
+eFy
+eFy
 urV
 urV
 urV
@@ -5525,17 +6279,17 @@ urV
 urV
 urV
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+xdx
+nHt
+oeW
+wwY
+oeW
+oeW
+oeW
+oeW
+giw
+oIC
+oIC
 urV
 urV
 urV
@@ -5976,23 +6730,23 @@ urV
 urV
 urV
 urV
+dXM
+oRH
+hez
+xQL
+dAz
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+adM
+adM
+afM
+afM
+afM
+afM
+afM
+afM
+oIC
+oIC
+oIC
 urV
 urV
 urV
@@ -6433,23 +7187,23 @@ urV
 urV
 urV
 urV
+qQE
+vyv
+vFO
+qyI
+kVE
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+phD
+oeW
+oeW
+wgm
+oeW
+oeW
+wgm
+gxy
+adM
+adM
 urV
 urV
 urV
@@ -6890,23 +7644,23 @@ urV
 urV
 urV
 urV
+bTl
+czY
+cxe
+wiH
+tZr
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+vRE
+cgN
+lNN
+oeW
+hzA
+oeW
+oeW
+oeW
+wwY
+oeW
 urV
 urV
 urV
@@ -7347,23 +8101,23 @@ urV
 urV
 urV
 urV
+okm
+okm
+okm
+okm
+okm
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+lNN
+oeW
+oeW
+oeW
+wgm
+oeW
+lJz
+oeW
+oeW
+psm
 urV
 urV
 urV
@@ -7804,23 +8558,23 @@ urV
 urV
 urV
 urV
+gcg
+jzw
+sYu
+xQL
+dAz
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+qkj
+jsT
+gVG
+dWO
+bpw
+fad
+xPv
+pJb
+oeW
+oeW
 urV
 urV
 urV
@@ -8261,23 +9015,23 @@ urV
 urV
 urV
 urV
+iJO
+iYZ
+kmV
+qyI
+kVE
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+ghP
+mUU
+xCL
+lQM
+kwZ
+acI
+jns
+oeW
+phD
+oeW
 urV
 urV
 urV
@@ -8718,23 +9472,23 @@ urV
 urV
 urV
 urV
+fGl
+qiR
+xfI
+wiH
+tZr
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+ghP
+nPt
+xCL
+lQM
+dRV
+bpw
+fad
+xPv
+cyy
+oeW
 urV
 urV
 urV
@@ -9175,23 +9929,23 @@ urV
 urV
 urV
 urV
+okm
+okm
+okm
+okm
+okm
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+ghP
+kwZ
+nmw
+ahy
+qDG
+mUU
+oYh
+xAP
+oeW
+oeW
 urV
 urV
 urV
@@ -9632,23 +10386,23 @@ urV
 urV
 urV
 urV
+oCe
+vYv
+fWX
+xQL
+dAz
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+bjx
+fos
+lgN
+qWF
+sdL
+fos
+aeH
+bWG
+oeW
+oeW
 urV
 urV
 urV
@@ -10089,23 +10843,23 @@ urV
 urV
 urV
 urV
+iId
+cLc
+olZ
+qyI
+kVE
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+oeW
+oeW
+oeW
+gPu
+fos
+aeH
+bWG
+oeW
+fqe
+oeW
 urV
 urV
 urV
@@ -10546,23 +11300,23 @@ urV
 urV
 urV
 urV
+vlp
+efm
+pRV
+wiH
+tZr
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+oeW
+oeW
+oeW
+oeW
+oeW
+oeW
+oeW
+oeW
+oeW
+oeW
 urV
 urV
 urV
@@ -11009,17 +11763,17 @@ urV
 urV
 urV
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+oeW
+oeW
+oeW
+oeW
+oeW
+oeW
+oeW
+oeW
+oeW
+oeW
 urV
 urV
 urV
@@ -11466,17 +12220,17 @@ urV
 urV
 urV
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+oeW
+oeW
+oeW
+qkj
+tux
+gVG
+dWO
+oeW
+fqe
+oeW
 urV
 urV
 urV
@@ -11923,17 +12677,17 @@ urV
 urV
 urV
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+qkj
+bpw
+gVG
+dWO
+yau
+nmw
+ahy
+oeW
+oeW
+oeW
 urV
 urV
 urV
@@ -12380,17 +13134,17 @@ urV
 urV
 urV
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+uFv
+kwZ
+nmw
+ahy
+mUU
+xCL
+lQM
+oeW
+oeW
+oeW
 urV
 urV
 urV
@@ -12837,17 +13591,17 @@ urV
 urV
 urV
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+oeW
+bjx
+fos
+lgN
+qWF
+mUU
+xCL
+lQM
+oeW
+oeW
+oeW
 urV
 urV
 urV
@@ -14203,25 +14957,25 @@ urV
 urV
 urV
 urV
+eRZ
+eRZ
+eRZ
 urV
+fti
+fti
+fti
 urV
+dOv
+dOv
+dOv
 urV
+wVk
+wVk
+wVk
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+bKN
+bKN
+bKN
 urV
 urV
 urV
@@ -14660,25 +15414,25 @@ urV
 urV
 urV
 urV
+eRZ
+eRZ
+eRZ
 urV
+fti
+fti
+fti
 urV
+dOv
+dOv
+dOv
 urV
+wVk
+wVk
+wVk
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+bKN
+bKN
+bKN
 urV
 urV
 urV
@@ -15117,25 +15871,25 @@ urV
 urV
 urV
 urV
+eRZ
+eRZ
+eRZ
 urV
+fti
+fti
+fti
 urV
+dOv
+dOv
+dOv
 urV
+wVk
+wVk
+wVk
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+bKN
+bKN
+bKN
 urV
 urV
 urV
@@ -16031,25 +16785,25 @@ urV
 urV
 urV
 urV
+trF
+trF
+trF
 urV
+dVb
+dVb
+dVb
 urV
+lVO
+lVO
+lVO
 urV
+dub
+dub
+dub
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+xcK
+xcK
+xcK
 urV
 urV
 urV
@@ -16488,25 +17242,25 @@ urV
 urV
 urV
 urV
+trF
+trF
+trF
 urV
+dVb
+dVb
+dVb
 urV
+lVO
+lVO
+lVO
 urV
+dub
+dub
+dub
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+xcK
+xcK
+xcK
 urV
 urV
 urV
@@ -16945,25 +17699,25 @@ urV
 urV
 urV
 urV
+trF
+trF
+trF
 urV
+dVb
+dVb
+dVb
 urV
+lVO
+lVO
+lVO
 urV
+dub
+dub
+dub
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+xcK
+xcK
+xcK
 urV
 urV
 urV
@@ -17859,25 +18613,25 @@ urV
 urV
 urV
 urV
+iEQ
+iEQ
+iEQ
 urV
+gVw
+gVw
+gVw
 urV
+czD
+czD
+czD
 urV
+rbU
+rbU
+rbU
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+rbr
+rbr
+rbr
 urV
 urV
 urV
@@ -18316,25 +19070,25 @@ urV
 urV
 urV
 urV
+iEQ
+iEQ
+iEQ
 urV
+gVw
+gVw
+gVw
 urV
+czD
+czD
+czD
 urV
+rbU
+rbU
+rbU
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+rbr
+rbr
+rbr
 urV
 urV
 urV
@@ -18773,25 +19527,25 @@ urV
 urV
 urV
 urV
+iEQ
+iEQ
+iEQ
 urV
+gVw
+gVw
+gVw
 urV
+czD
+czD
+czD
 urV
+rbU
+rbU
+rbU
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+rbr
+rbr
+rbr
 urV
 urV
 urV
@@ -19687,25 +20441,25 @@ urV
 urV
 urV
 urV
+kzN
+kzN
+kzN
 urV
+rzF
+rzF
+rzF
 urV
+ljG
+ljG
+ljG
 urV
+nuv
+nuv
+nuv
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+qzS
+qzS
+qzS
 urV
 urV
 urV
@@ -20144,25 +20898,25 @@ urV
 urV
 urV
 urV
+kzN
+kzN
+kzN
 urV
+rzF
+rzF
+rzF
 urV
+ljG
+ljG
+ljG
 urV
+nuv
+nuv
+nuv
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+qzS
+qzS
+qzS
 urV
 urV
 urV
@@ -20601,25 +21355,25 @@ urV
 urV
 urV
 urV
+kzN
+kzN
+kzN
 urV
+rzF
+rzF
+rzF
 urV
+ljG
+ljG
+ljG
 urV
+nuv
+nuv
+nuv
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+qzS
+qzS
+qzS
 urV
 urV
 urV
@@ -21515,25 +22269,25 @@ urV
 urV
 urV
 urV
+suJ
+suJ
+suJ
 urV
+sQV
+sQV
+sQV
 urV
+iQK
+iQK
+iQK
 urV
+xoy
+xoy
+xoy
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+cYw
+cYw
+cYw
 urV
 urV
 urV
@@ -21972,25 +22726,25 @@ urV
 urV
 urV
 urV
+suJ
+suJ
+suJ
 urV
+sQV
+sQV
+sQV
 urV
+iQK
+iQK
+iQK
 urV
+xoy
+xoy
+xoy
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+cYw
+cYw
+cYw
 urV
 urV
 urV
@@ -22429,25 +23183,25 @@ urV
 urV
 urV
 urV
+suJ
+suJ
+suJ
 urV
+sQV
+sQV
+sQV
 urV
+iQK
+iQK
+iQK
 urV
+xoy
+xoy
+xoy
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+cYw
+cYw
+cYw
 urV
 urV
 urV
@@ -23343,25 +24097,25 @@ urV
 urV
 urV
 urV
+iFq
+iFq
+iFq
 urV
+fUP
+fUP
+fUP
 urV
+oVN
+oVN
+oVN
 urV
+orK
+orK
+orK
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+wac
+wac
+wac
 urV
 urV
 urV
@@ -23800,25 +24554,25 @@ urV
 urV
 urV
 urV
+iFq
+iFq
+iFq
 urV
+fUP
+fUP
+fUP
 urV
+oVN
+oVN
+oVN
 urV
+orK
+orK
+orK
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+wac
+wac
+wac
 urV
 urV
 urV
@@ -24257,25 +25011,25 @@ urV
 urV
 urV
 urV
+iFq
+iFq
+iFq
 urV
+fUP
+fUP
+fUP
 urV
+oVN
+oVN
+oVN
 urV
+orK
+orK
+orK
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+wac
+wac
+wac
 urV
 urV
 urV
@@ -25171,25 +25925,25 @@ urV
 urV
 urV
 urV
+fQB
+fQB
+fQB
 urV
+jTY
+jTY
+jTY
 urV
+mxP
+mxP
+mxP
 urV
+oSC
+oSC
+oSC
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+tgE
+tgE
+tgE
 urV
 urV
 urV
@@ -25628,25 +26382,25 @@ urV
 urV
 urV
 urV
+fQB
+fQB
+fQB
 urV
+jTY
+jTY
+jTY
 urV
+mxP
+mxP
+mxP
 urV
+oSC
+oSC
+oSC
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+tgE
+tgE
+tgE
 urV
 urV
 urV
@@ -26085,25 +26839,25 @@ urV
 urV
 urV
 urV
+fQB
+fQB
+fQB
 urV
+jTY
+jTY
+jTY
 urV
+mxP
+mxP
+mxP
 urV
+oSC
+oSC
+oSC
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+tgE
+tgE
+tgE
 urV
 urV
 urV
@@ -26999,23 +27753,23 @@ urV
 urV
 urV
 urV
+oeW
+oeW
+oeW
 urV
 urV
+lVO
+tBX
+urV
+lVO
+twc
 urV
 urV
+lVO
+nBx
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+lVO
+sWU
 urV
 urV
 urV
@@ -27456,23 +28210,23 @@ urV
 urV
 urV
 urV
+oeW
+oeW
+oeW
 urV
 urV
+lVO
+tir
+urV
+lVO
+bXX
 urV
 urV
+lVO
+bRi
 urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
-urV
+lVO
+hik
 urV
 urV
 urV
@@ -27913,9 +28667,9 @@ urV
 urV
 urV
 urV
-urV
-urV
-urV
+oeW
+oeW
+oeW
 urV
 urV
 urV
