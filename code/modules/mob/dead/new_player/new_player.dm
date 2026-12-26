@@ -77,7 +77,7 @@
 
 	output += "</center>"
 
-	var/datum/browser/popup = new(src, "playersetup", "<div align='center'>Coy-Co Cryogenics Soul Selector</div>", 200, 280)
+	var/datum/browser/popup = new(src, "playersetup", "<div align='center'>Coyote Gulch</div>", 200, 350)
 	popup.set_window_options("can_close=0")
 	popup.set_content(output.Join())
 	popup.open(FALSE)

@@ -109,7 +109,7 @@ GLOBAL_LIST_EMPTY(preferences_datums)
 	var/path
 	var/vr_path
 	var/default_slot = 1				//Holder so it doesn't default to slot 1, rather the last one used
-	var/max_save_slots = 30
+	var/max_save_slots = 8
 	var/lockdown = FALSE // prevents any funny business while we delete
 
 	//non-preference stuff
@@ -498,7 +498,7 @@ GLOBAL_LIST_EMPTY(preferences_datums)
 			load_path(C.ckey)
 			unlock_content = C.IsByondMember()
 			if(unlock_content)
-				max_save_slots = 30
+				max_save_slots = 8
 	var/loaded_preferences_successfully = load_preferences()
 	if(loaded_preferences_successfully)
 		if(load_character())
@@ -576,13 +576,13 @@ GLOBAL_LIST_EMPTY(preferences_datums)
 				llogin_msg += " ([span_alert("[SSeconomy.format_currency(cash_change, TRUE)]")] inactivity tax)"
 			llogin_msg += "</center>"
 			dat += llogin_msg.Join()
-			dat += "<center><a href='?_src_=prefs;preference=special;task=menu'><b>Character Attributes</b></a></center><br>"
+			dat += "<center><a href='?_src_=prefs;preference=special;task=menu'><b>Character Attributes</b></a></center>"
 			if(CONFIG_GET(flag/roundstart_traits))
 				dat += "<center>"
 				if(SSquirks.initialized && !(PMC_QUIRK_OVERHAUL_2K23 in current_version))
 					dat += "<a href='?_src_=prefs;preference=quirk_migrate'>CLICK HERE to migrate your old quirks to the new system!</a>"
 				dat += "<a href='?_src_=prefs;preference=quirkmenu'>"
-				dat += "<h2>Configure Quirks</a></h2><br></center>"
+				dat += "<h2>Configure Quirks</a></h2></center>"
 				dat += "</a>"
 				dat += "<center><b>Current Quirks:</b> [get_my_quirks()]</center>"
 			//Left Column

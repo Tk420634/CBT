@@ -30,4 +30,5 @@ export const FONTS = [
   'Trebuchet MS',
   'Courier New',
   'Lucida Console',
+  'Rockwell',
 ];
