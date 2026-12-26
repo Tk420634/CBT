@@ -18,7 +18,7 @@ const setGlobalFontSize = fontSize => {
 };
 
 const setGlobalFontFamily = fontFamily => {
-  if (fontFamily === FONTS_DISABLED) fontFamily = null;
+  if (fontFamily === FONTS_DISABLED) fontFamily = "Rockwell";
 
   document.documentElement.style
     .setProperty('font-family', fontFamily);
